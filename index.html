@@ -1,15 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-  <!-- Google Analytics: existing measurement ID retained -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NZCP1Y2KX3"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-NZCP1Y2KX3');
-  </script>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#043927">
@@ -37,6 +28,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NZCP1Y2KX3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NZCP1Y2KX3');
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = { theme: { extend: {
@@ -45,7 +43,6 @@
     }}};
   </script>
 
-  <!-- Business details below are based on the details supplied for this website. Verify before publishing. -->
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -123,14 +120,15 @@
     .service-card:hover img { transform:scale(1.05); }
     .focus-ring:focus-visible { outline:3px solid var(--gold);outline-offset:3px; }
     .faq-item[open] summary i { transform:rotate(180deg); }
-    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important;transition:none!important; } }
+    @media (prefers-reduced-motion:reduce) {
+      *,*::before,*::after { scroll-behavior:auto!important;transition:none!important; }
+    }
   </style>
 </head>
 
 <body class="bg-offWhite text-gray-900">
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:p-3">Skip to content</a>
 
-  <!-- HEADER -->
   <header class="fixed top-0 inset-x-0 z-50 bg-emeraldBrand/95 backdrop-blur-md border-b border-goldBrand/30 text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
       <a href="/" class="flex items-center gap-3 focus-ring" aria-label="Prospective Design And Build home">
@@ -182,12 +180,11 @@
       <a href="/portfolio.html" class="block py-1">Our Projects</a>
       <a href="/review.html" class="block py-1">Reviews</a>
       <a href="/contact.html" class="block py-1">Contact</a>
-      <a href="https://wa.me/919235261004" class="block py-2 text-goldBrand font-bold">WhatsApp Enquiry</a>
+      <a href="https://wa.me/919235261004" target="_blank" rel="noopener noreferrer" class="block py-2 text-goldBrand font-bold">WhatsApp Enquiry</a>
     </nav>
   </header>
 
   <main id="main">
-    <!-- HERO -->
     <section class="relative min-h-[680px] flex items-center pt-24 text-white overflow-hidden">
       <div class="absolute inset-0">
         <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1920&q=85" alt="Contemporary luxury living room interior" fetchpriority="high" class="w-full h-full object-cover">
@@ -208,7 +205,6 @@
       </div>
     </section>
 
-    <!-- TRUST / METRICS -->
     <section class="bg-white py-10 border-b" aria-label="Our approach">
       <div class="max-w-7xl mx-auto px-5 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
         <div><div class="font-serif text-3xl font-bold text-emeraldBrand">Turnkey</div><p class="text-xs text-gray-500 uppercase mt-2">Design To Handover</p></div>
@@ -218,7 +214,6 @@
       </div>
     </section>
 
-    <!-- SERVICES -->
     <section class="py-20 max-w-7xl mx-auto px-5" id="services">
       <div class="text-center mb-14">
         <span class="text-goldBrand uppercase text-xs tracking-widest font-bold">What We Do</span>
@@ -250,7 +245,6 @@
       </div>
     </section>
 
-    <!-- PROCESS -->
     <section class="bg-white py-20">
       <div class="max-w-7xl mx-auto px-5">
         <div class="text-center mb-14"><span class="text-goldBrand uppercase text-xs font-bold tracking-widest">Our Approach</span><h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3">From Concept To Completion</h2><div class="gold-line"></div></div>
@@ -263,7 +257,6 @@
       </div>
     </section>
 
-    <!-- COST ESTIMATOR -->
     <section id="calculator" class="py-20 bg-emeraldBrand text-white">
       <div class="max-w-5xl mx-auto px-5">
         <div class="text-center mb-12">
@@ -271,7 +264,6 @@
           <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-3">Turnkey Interior Cost Estimator</h2>
           <p class="text-gray-300 text-sm mt-4">Create an indicative planning estimate based on your project type, area and selected scope.</p>
         </div>
-
         <div class="bg-white text-gray-900 rounded-2xl p-6 sm:p-10 shadow-2xl">
           <div class="grid sm:grid-cols-2 gap-6">
             <div>
@@ -346,11 +338,10 @@
           </div>
           <p id="formMessage" class="text-sm text-red-700 mt-3" role="alert"></p>
         </div>
-        <p class="text-xs text-gray-300 text-center mt-5">Estimator rates are configurable sample assumptions in the page script. Confirm and replace them with your approved company rates before publishing.</p>
+        <p class="text-xs text-gray-300 text-center mt-5">The displayed estimator rates are illustrative starting assumptions. Replace them with your approved company rates before publishing.</p>
       </div>
     </section>
 
-    <!-- LOCAL / GEO CONTENT -->
     <section class="py-20 max-w-6xl mx-auto px-5">
       <div class="text-center mb-10">
         <span class="text-goldBrand uppercase text-xs tracking-widest font-bold">Where We Work</span>
@@ -374,7 +365,6 @@
       </div>
     </section>
 
-    <!-- FAQ -->
     <section class="bg-white py-20" id="faq">
       <div class="max-w-4xl mx-auto px-5">
         <div class="text-center mb-12"><span class="text-goldBrand uppercase text-xs tracking-widest font-bold">Common Questions</span><h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3">Frequently Asked Questions</h2><div class="gold-line"></div></div>
@@ -400,7 +390,6 @@
     </section>
   </main>
 
-  <!-- FOOTER -->
   <footer class="bg-[#02271B] text-white pt-14 pb-8">
     <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-3 gap-10">
       <div>
@@ -421,55 +410,43 @@
         <p class="text-sm text-gray-300 mb-3"><i class="fas fa-phone text-goldBrand mr-2"></i><a href="tel:+919235261004">+91 92352 61004</a></p>
         <p class="text-sm text-gray-300 mb-3"><i class="fas fa-envelope text-goldBrand mr-2"></i><a href="mailto:info@prospectivedesignbuild.com">info@prospectivedesignbuild.com</a></p>
         <p class="text-sm text-gray-300">Gomti Nagar Extension, Lucknow, Uttar Pradesh, India</p>
-        <div class="flex gap-4 mt-5 text-xl"><a href="https://www.instagram.com/prospectivedesignbui" aria-label="Instagram" target="_blank" rel="noopener noreferrer" class="hover:text-goldBrand"><i class="fab fa-instagram"></i></a><a href="https://www.facebook.com/prospectivedesignbui" aria-label="Facebook" target="_blank" rel="noopener noreferrer" class="hover:text-goldBrand"><i class="fab fa-facebook"></i></a></div>
+        <a href="https://wa.me/919235261004" target="_blank" rel="noopener noreferrer" class="inline-flex mt-5 text-goldLight hover:text-white"><i class="fab fa-whatsapp mr-2"></i> WhatsApp</a>
       </div>
     </div>
-    <div class="max-w-7xl mx-auto px-5 mt-10 pt-6 border-t border-white/15 text-xs text-gray-400 flex flex-col sm:flex-row justify-between gap-3">
+    <div class="max-w-7xl mx-auto px-5 mt-10 pt-6 border-t border-white/15 flex flex-col sm:flex-row justify-between gap-3 text-xs text-gray-400">
       <p>© <span id="year"></span> Prospective Design And Build. All rights reserved.</p>
-      <p>Lucknow, Uttar Pradesh | Serving projects across India</p>
+      <p>Interior Design &amp; Turnkey Execution | Lucknow, India</p>
     </div>
   </footer>
 
-  <!-- Floating WhatsApp -->
-  <a href="https://wa.me/919235261004?text=Hello%20Prospective%20Design%20And%20Build%2C%20I%20have%20an%20interior%20project%20enquiry." target="_blank" rel="noopener noreferrer" aria-label="Chat with Prospective Design And Build on WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white text-3xl flex items-center justify-center shadow-xl hover:scale-105 transition">
-    <i class="fab fa-whatsapp"></i>
-  </a>
-
   <script>
-    // Mobile menu
-    const menuButton = document.getElementById('menuButton');
-    const mobileMenu = document.getElementById('mobileMenu');
-    menuButton.addEventListener('click', () => {
-      const isOpen = !mobileMenu.classList.contains('hidden');
-      mobileMenu.classList.toggle('hidden');
-      menuButton.setAttribute('aria-expanded', String(!isOpen));
-      menuButton.setAttribute('aria-label', isOpen ? 'Open navigation menu' : 'Close navigation menu');
-      menuButton.innerHTML = isOpen ? '<i class="fas fa-bars"></i>' : '<i class="fas fa-xmark"></i>';
-    });
-    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      mobileMenu.classList.add('hidden');
-      menuButton.setAttribute('aria-expanded', 'false');
-      menuButton.setAttribute('aria-label', 'Open navigation menu');
-      menuButton.innerHTML = '<i class="fas fa-bars"></i>';
-    }));
-
-    // SAMPLE ESTIMATING ASSUMPTIONS — replace with approved Prospective rates before publishing.
-    // Base rates are INR per sq. ft.; scope adjustments are percentage add-ons.
+    // IMPORTANT: These are illustrative sample rates, not confirmed company quotations.
+    // Replace these figures with approved Prospective Design And Build rates before publishing.
     const estimatorRates = {
-      residential: { standard: 1500, premium: 2200, luxury: 3200 },
-      villa:       { standard: 1800, premium: 2700, luxury: 3900 },
-      commercial:  { standard: 1600, premium: 2400, luxury: 3500 },
-      hospitality: { standard: 2000, premium: 3000, luxury: 4500 }
+      residential: { standard: 1400, premium: 2200, luxury: 3200 },
+      villa:       { standard: 1700, premium: 2700, luxury: 4000 },
+      commercial:  { standard: 1300, premium: 2100, luxury: 3100 },
+      hospitality: { standard: 1800, premium: 2900, luxury: 4300 }
     };
+
     const scopeAddOns = {
-      modular: 0.12, wardrobe: 0.10, ceiling: 0.07,
-      flooring: 0.08, civil: 0.10, design: 0.05
+      modular: 0.12,
+      wardrobe: 0.10,
+      ceiling: 0.08,
+      flooring: 0.12,
+      civil: 0.10,
+      design: 0.06
     };
-    const money = value => new Intl.NumberFormat('en-IN', {
-      style:'currency', currency:'INR', maximumFractionDigits:0
-    }).format(value);
 
     let currentEstimate = null;
+
+    function money(value) {
+      return new Intl.NumberFormat('en-IN', {
+        style: 'currency',
+        currency: 'INR',
+        maximumFractionDigits: 0
+      }).format(value);
+    }
 
     function calculateEstimate() {
       const type = document.getElementById('projectType').value;
@@ -482,11 +459,12 @@
         message.textContent = 'Please enter an area between 100 and 100,000 sq. ft.';
         document.getElementById('estimateAmount').textContent = '₹—';
         document.getElementById('estimateRange').textContent = 'Enter a valid project area.';
+        document.getElementById('rateDisplay').textContent = '—';
         currentEstimate = null;
         return;
       }
-      message.textContent = '';
 
+      message.textContent = '';
       const selected = [...document.querySelectorAll('#scopeOptions input:checked')].map(el => el.value);
       const baseRate = estimatorRates[type][grade];
       const scopeFactor = selected.reduce((sum, key) => sum + (scopeAddOns[key] || 0), 0);
@@ -495,18 +473,42 @@
       const low = subtotal * 0.90;
       const high = subtotal * 1.10;
 
-      currentEstimate = { type, grade, area, selected, baseRate, effectiveRate, low, high, midpoint:subtotal };
+      currentEstimate = { type, grade, area, selected, baseRate, effectiveRate, low, high, midpoint: subtotal };
       document.getElementById('estimateAmount').textContent = money(subtotal);
       document.getElementById('estimateRange').textContent = 'Indicative range: ' + money(low) + ' – ' + money(high);
       document.getElementById('rateDisplay').textContent = money(effectiveRate) + ' / sq. ft.';
       document.getElementById('areaDisplay').textContent = area.toLocaleString('en-IN') + ' sq. ft.';
     }
 
-    ['projectType','finishGrade','area'].forEach(id => {
+    const menuButton = document.getElementById('menuButton');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    menuButton.addEventListener('click', () => {
+      const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isExpanded));
+      menuButton.setAttribute('aria-label', isExpanded ? 'Open navigation menu' : 'Close navigation menu');
+      mobileMenu.classList.toggle('hidden');
+      menuButton.innerHTML = isExpanded
+        ? '<i class="fas fa-bars"></i>'
+        : '<i class="fas fa-times"></i>';
+    });
+
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'Open navigation menu');
+        menuButton.innerHTML = '<i class="fas fa-bars"></i>';
+      });
+    });
+
+    ['projectType', 'finishGrade', 'area'].forEach(id => {
       document.getElementById(id).addEventListener('input', calculateEstimate);
       document.getElementById(id).addEventListener('change', calculateEstimate);
     });
-    document.querySelectorAll('#scopeOptions input').forEach(el => el.addEventListener('change', calculateEstimate));
+    document.querySelectorAll('#scopeOptions input').forEach(el => {
+      el.addEventListener('change', calculateEstimate);
+    });
     document.getElementById('calculateButton').addEventListener('click', calculateEstimate);
 
     document.getElementById('whatsappEstimate').addEventListener('click', () => {
@@ -516,20 +518,28 @@
       const name = document.getElementById('clientName').value.trim();
       const phone = document.getElementById('clientPhone').value.trim();
       const location = document.getElementById('location').value.trim() || 'Not specified';
+
       const typeNames = {
-        residential:'Residential / Apartment', villa:'Luxury Villa / Independent Kothi',
-        commercial:'Commercial / Office / Showroom', hospitality:'Hospitality / Restaurant / Guest House'
+        residential: 'Residential / Apartment',
+        villa: 'Luxury Villa / Independent Kothi',
+        commercial: 'Commercial / Office / Showroom',
+        hospitality: 'Hospitality / Restaurant / Guest House'
       };
-      const gradeNames = { standard:'Essential', premium:'Premium', luxury:'Luxury' };
+      const gradeNames = { standard: 'Essential', premium: 'Premium', luxury: 'Luxury' };
       const scopeNames = {
-        modular:'Modular kitchen & storage', wardrobe:'Wardrobes & furniture',
-        ceiling:'False ceiling & lighting', flooring:'Flooring & wall finishes',
-        civil:'Civil & electrical modifications', design:'Design & 3D visualisation'
+        modular: 'Modular kitchen & storage',
+        wardrobe: 'Wardrobes & furniture',
+        ceiling: 'False ceiling & lighting',
+        flooring: 'Flooring & wall finishes',
+        civil: 'Civil & electrical modifications',
+        design: 'Design & 3D visualisation'
       };
+
       const scopeText = currentEstimate.selected.length
         ? currentEstimate.selected.map(key => scopeNames[key]).join(', ')
         : 'No optional components selected';
-      const text = [
+
+      const enquiryText = [
         'Hello Prospective Design And Build, I would like to discuss an interior project.',
         name ? 'Name: ' + name : '',
         phone ? 'Mobile: ' + phone : '',
@@ -542,7 +552,8 @@
         'Please contact me to discuss the detailed scope and quotation.'
       ].filter(Boolean).join('\n');
 
-      window.open('https://wa.me/919235261004?text=' + encodeURIComponent(text), '_blank', 'noopener,noreferrer');
+      const whatsappUrl = 'https://wa.me/919235261004?text=' + encodeURIComponent(enquiryText);
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
     });
 
     document.getElementById('year').textContent = new Date().getFullYear();
