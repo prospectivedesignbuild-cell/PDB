@@ -6,7 +6,6 @@
   <meta name="theme-color" content="#043927">
   <title>Interior Designer in Lucknow | Prospective Design &amp; Build</title>
   <meta name="description" content="Luxury home, villa, commercial and hospitality interiors in Lucknow. Prospective Design &amp; Build delivers design, 3D planning and turnkey execution.">
-  <meta name="keywords" content="Interior Designer in Lucknow, Turnkey Interior Design Lucknow, Luxury Villa Interior Lucknow, Residential Interior Design, Commercial Interior Design, Hospitality Interior Design">
   <meta name="author" content="Prospective Design And Build">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://www.prospectivedesignbuild.com/">
@@ -124,12 +123,13 @@
     .service-card:hover img { transform:scale(1.05); }
     .focus-ring:focus-visible { outline:3px solid var(--gold);outline-offset:3px; }
     .faq-item[open] summary i { transform:rotate(180deg); }
+    .faq-item summary { list-style:none; cursor:pointer; }
+    .faq-item summary::-webkit-details-marker { display:none; }
     @media (prefers-reduced-motion:reduce) {
       *,*::before,*::after { scroll-behavior:auto!important;transition:none!important; }
     }
   </style>
 </head>
-
 <body class="bg-offWhite text-gray-900">
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:p-3">Skip to content</a>
 
@@ -247,367 +247,247 @@
           <div class="p-7"><h3 class="font-serif text-xl font-bold text-emeraldBrand mb-3">Complete Turnkey Interior Solutions</h3><p class="text-gray-600 text-sm leading-relaxed mb-4">One coordinated process covering planning, 3D design, material selection, civil work, modular execution, installation and project handover.</p><span class="text-goldBrand text-xs font-bold uppercase">Explore Turnkey Solutions →</span></div>
         </a>
       </div>
-    </section>
-
-    <section class="bg-white py-20">
+          <section class="bg-white py-20 border-y" id="approach">
       <div class="max-w-7xl mx-auto px-5">
-        <div class="text-center mb-14"><span class="text-goldBrand uppercase text-xs font-bold tracking-widest">Our Approach</span><h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3">From Concept To Completion</h2><div class="gold-line"></div></div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          <div class="text-center p-6"><div class="w-16 h-16 rounded-full bg-emeraldBrand text-goldBrand flex items-center justify-center text-2xl mx-auto mb-5"><i class="fas fa-clipboard-list"></i></div><h3 class="font-bold text-emeraldBrand mb-2">01. Consultation</h3><p class="text-sm text-gray-600">Understanding your requirements, space, scope and project goals.</p></div>
-          <div class="text-center p-6"><div class="w-16 h-16 rounded-full bg-emeraldBrand text-goldBrand flex items-center justify-center text-2xl mx-auto mb-5"><i class="fas fa-drafting-compass"></i></div><h3 class="font-bold text-emeraldBrand mb-2">02. Design &amp; Planning</h3><p class="text-sm text-gray-600">Layout planning, design concepts, 3D visualisation and specifications.</p></div>
-          <div class="text-center p-6"><div class="w-16 h-16 rounded-full bg-emeraldBrand text-goldBrand flex items-center justify-center text-2xl mx-auto mb-5"><i class="fas fa-hammer"></i></div><h3 class="font-bold text-emeraldBrand mb-2">03. Execution</h3><p class="text-sm text-gray-600">Coordinated materials, civil work, installations and site execution.</p></div>
-          <div class="text-center p-6"><div class="w-16 h-16 rounded-full bg-emeraldBrand text-goldBrand flex items-center justify-center text-2xl mx-auto mb-5"><i class="fas fa-key"></i></div><h3 class="font-bold text-emeraldBrand mb-2">04. Handover</h3><p class="text-sm text-gray-600">Final inspection, finishing and project handover as per agreed scope.</p></div>
+        <div class="text-center mb-14">
+          <span class="text-goldBrand uppercase text-xs tracking-widest font-bold">Our Approach</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3">From Concept To Completion</h2>
+          <div class="gold-line"></div>
         </div>
+        <ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <li class="border-t-2 border-goldBrand pt-5"><h3 class="font-serif text-xl font-bold text-emeraldBrand mb-2">1. Consultation</h3><p class="text-sm text-gray-600 leading-relaxed">Understanding your requirements, space, scope and project goals.</p></li>
+          <li class="border-t-2 border-goldBrand pt-5"><h3 class="font-serif text-xl font-bold text-emeraldBrand mb-2">2. Design &amp; Planning</h3><p class="text-sm text-gray-600 leading-relaxed">Layout planning, design concepts, 3D visualisation and specifications.</p></li>
+          <li class="border-t-2 border-goldBrand pt-5"><h3 class="font-serif text-xl font-bold text-emeraldBrand mb-2">3. Execution</h3><p class="text-sm text-gray-600 leading-relaxed">Coordinated materials, civil work, installations and site execution.</p></li>
+          <li class="border-t-2 border-goldBrand pt-5"><h3 class="font-serif text-xl font-bold text-emeraldBrand mb-2">4. Handover</h3><p class="text-sm text-gray-600 leading-relaxed">Final inspection, finishing and project handover as per agreed scope.</p></li>
+        </ol>
       </div>
     </section>
 
-    <section id="calculator" class="py-20 bg-emeraldBrand text-white">
-      <div class="max-w-5xl mx-auto px-5">
-        <div class="text-center mb-12">
-          <span class="text-goldBrand text-xs uppercase tracking-widest font-bold">Plan Your Project</span>
-          <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-3">Turnkey Interior Cost Estimator</h2>
-          <p class="text-gray-300 text-sm mt-4">Create an indicative planning estimate based on your project type, area and selected scope.</p>
-        </div>
-        <div class="bg-white text-gray-900 rounded-2xl p-6 sm:p-10 shadow-2xl">
-          <div class="grid sm:grid-cols-2 gap-6">
-            <div>
-              <label for="projectType" class="block text-xs font-bold uppercase mb-2">Project Type</label>
-              <select id="projectType" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm">
-                <option value="residential">Residential / Apartment</option>
-                <option value="villa">Luxury Villa / Independent Kothi</option>
-                <option value="commercial">Commercial / Office / Showroom</option>
-                <option value="hospitality">Hospitality / Restaurant / Guest House</option>
-              </select>
-            </div>
-            <div>
-              <label for="finishGrade" class="block text-xs font-bold uppercase mb-2">Finish Specification</label>
-              <select id="finishGrade" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm">
-                <option value="standard">Essential</option>
-                <option value="premium" selected>Premium</option>
-                <option value="luxury">Luxury</option>
-              </select>
-            </div>
-            <div>
-              <label for="area" class="block text-xs font-bold uppercase mb-2">Approx. Carpet / Interior Area (sq. ft.)</label>
-              <input id="area" type="number" min="100" max="100000" step="1" value="1200" inputmode="numeric" aria-describedby="areaHelp formMessage" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm" placeholder="e.g. 1200">
-              <p id="areaHelp" class="text-xs text-gray-500 mt-1">Enter the approximate area to be considered for interior work.</p>
-            </div>
-            <div>
-              <label for="location" class="block text-xs font-bold uppercase mb-2">Project Location</label>
-              <input id="location" type="text" maxlength="80" autocomplete="address-level2" value="Lucknow" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm" placeholder="e.g. Gomti Nagar, Lucknow">
-            </div>
-          </div>
-
-          <div class="mt-8">
-            <p class="block text-xs font-bold uppercase mb-3">Select Required Work Components</p>
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3" id="scopeOptions">
-              <label class="flex items-center gap-3 border rounded-lg p-3 text-sm"><input type="checkbox" value="modular" checked class="accent-emerald-700"> Modular kitchen &amp; storage</label>
-              <label class="flex items-center gap-3 border rounded-lg p-3 text-sm"><input type="checkbox" value="wardrobe" checked class="accent-emerald-700"> Wardrobes &amp; furniture</label>
-              <label class="flex items-center gap-3 border rounded-lg p-3 text-sm"><input type="checkbox" value="ceiling" checked class="accent-emerald-700"> False ceiling &amp; lighting</label>
-              <label class="flex items-center gap-3 border rounded-lg p-3 text-sm"><input type="checkbox" value="flooring" class="accent-emerald-700"> Flooring &amp; wall finishes</label>
-              <label class="flex items-center gap-3 border rounded-lg p-3 text-sm"><input type="checkbox" value="civil" class="accent-emerald-700"> Civil &amp; electrical modifications</label>
-              <label class="flex items-center gap-3 border rounded-lg p-3 text-sm"><input type="checkbox" value="design" checked class="accent-emerald-700"> Design &amp; 3D visualisation</label>
-            </div>
-          </div>
-
-          <div class="mt-8 grid sm:grid-cols-2 gap-4">
-            <div>
-              <label for="clientName" class="block text-xs font-bold uppercase mb-2">Your Name (optional)</label>
-              <input id="clientName" type="text" maxlength="80" autocomplete="name" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm" placeholder="Enter your name">
-            </div>
-            <div>
-              <label for="clientPhone" class="block text-xs font-bold uppercase mb-2">Mobile Number (optional)</label>
-              <input id="clientPhone" type="tel" maxlength="15" inputmode="tel" autocomplete="tel" aria-describedby="formMessage" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm" placeholder="Enter your mobile number">
-            </div>
-          </div>
-
-          <div class="mt-8 bg-emeraldBrand text-white rounded-xl p-6">
-            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
-              <div>
-                <p class="text-goldLight text-xs uppercase tracking-widest font-bold">Indicative Project Budget</p>
-                <p id="estimateAmount" class="font-serif text-3xl sm:text-4xl font-bold mt-2" aria-live="polite">₹—</p>
-                <p id="estimateRange" class="text-gray-300 text-sm mt-2">Select your project details to calculate.</p>
-              </div>
-              <div class="text-sm text-gray-300 sm:text-right">
-                <p>Approx. rate: <strong id="rateDisplay" class="text-white">—</strong></p>
-                <p>Area: <strong id="areaDisplay" class="text-white">1,200 sq. ft.</strong></p>
-              </div>
-            </div>
-            <p class="text-xs text-gray-300 mt-5 leading-relaxed">Planning estimate only, not a quotation or commitment. Final pricing depends on site measurements, drawings, brands, materials, specifications, taxes and confirmed scope.</p>
-          </div>
-
-          <div class="flex flex-col sm:flex-row gap-3 mt-6">
-            <button id="calculateButton" type="button" class="flex-1 bg-goldBrand text-emeraldBrand px-6 py-4 rounded-lg font-bold hover:bg-goldLight">Update Estimate</button>
-            <button id="whatsappEstimate" type="button" class="flex-1 bg-[#25D366] text-white px-6 py-4 rounded-lg font-bold hover:brightness-95"><i class="fab fa-whatsapp mr-2"></i> Send Enquiry on WhatsApp</button>
-          </div>
-          <p id="formMessage" class="text-sm text-red-700 mt-3" role="alert" aria-live="polite"></p>
-        </div>
-        <p class="text-xs text-gray-300 text-center mt-5">The displayed estimator rates are illustrative starting assumptions. Replace them with your approved company rates before publishing.</p>
-      </div>
-    </section>
-
-    <section class="py-20 max-w-6xl mx-auto px-5">
+    <section class="py-20 max-w-5xl mx-auto px-5" id="calculator">
       <div class="text-center mb-10">
-        <span class="text-goldBrand uppercase text-xs tracking-widest font-bold">Where We Work</span>
-        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3">Interior Design &amp; Turnkey Projects in Lucknow</h2>
+        <span class="text-goldBrand uppercase text-xs tracking-widest font-bold">Plan Your Project</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3">Turnkey Interior Cost Estimator</h2>
+        <div class="gold-line"></div>
+        <p class="max-w-2xl mx-auto text-gray-600">Create an indicative planning estimate based on your project type, area and selected scope.</p>
+      </div>
+
+      <div class="bg-white rounded-xl border shadow-sm p-6 sm:p-8 grid md:grid-cols-2 gap-8">
+        <div class="space-y-5">
+          <div>
+            <label for="projectType" class="block text-sm font-semibold mb-1">Project Type</label>
+            <select id="projectType" class="w-full border rounded-md px-3 py-3 bg-white">
+              <option value="residential">Residential / Apartment</option>
+              <option value="villa">Luxury Villa / Independent Kothi</option>
+              <option value="commercial">Commercial / Office / Showroom</option>
+              <option value="hospitality">Hospitality / Restaurant / Guest House</option>
+            </select>
+          </div>
+          <div>
+            <label for="finish" class="block text-sm font-semibold mb-1">Finish Specification</label>
+            <select id="finish" class="w-full border rounded-md px-3 py-3 bg-white">
+              <option value="essential">Essential</option>
+              <option value="premium" selected>Premium</option>
+              <option value="luxury">Luxury</option>
+            </select>
+          </div>
+          <div>
+            <label for="area" class="block text-sm font-semibold mb-1">Approx. Carpet / Interior Area (sq. ft.)</label>
+            <input id="area" type="number" min="100" max="100000" step="50" value="1200" inputmode="numeric" class="w-full border rounded-md px-3 py-3">
+            <p class="text-xs text-gray-500 mt-1">Enter the approximate area to be considered for interior work.</p>
+          </div>
+          <div>
+            <label for="location" class="block text-sm font-semibold mb-1">Project Location</label>
+            <select id="location" class="w-full border rounded-md px-3 py-3 bg-white">
+              <option value="lucknow">Lucknow</option>
+              <option value="up">Other city in Uttar Pradesh</option>
+              <option value="india">Other state in India</option>
+            </select>
+          </div>
+          <fieldset>
+            <legend class="block text-sm font-semibold mb-2">Select Required Work Components</legend>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+              <label class="flex items-center gap-2"><input type="checkbox" class="comp" value="kitchen" checked> Modular kitchen &amp; storage</label>
+              <label class="flex items-center gap-2"><input type="checkbox" class="comp" value="wardrobe" checked> Wardrobes &amp; furniture</label>
+              <label class="flex items-center gap-2"><input type="checkbox" class="comp" value="ceiling" checked> False ceiling &amp; lighting</label>
+              <label class="flex items-center gap-2"><input type="checkbox" class="comp" value="flooring" checked> Flooring &amp; wall finishes</label>
+              <label class="flex items-center gap-2"><input type="checkbox" class="comp" value="civil" checked> Civil &amp; electrical modifications</label>
+              <label class="flex items-center gap-2"><input type="checkbox" class="comp" value="design" checked> Design &amp; 3D visualisation</label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="flex flex-col">
+          <div class="bg-emeraldBrand text-white rounded-xl p-6 text-center">
+            <p class="text-xs uppercase tracking-widest text-goldLight mb-2">Indicative Project Budget</p>
+            <p id="estimateValue" class="font-serif text-3xl sm:text-4xl font-bold text-goldBrand" aria-live="polite">₹—</p>
+            <p id="estimateNote" class="text-sm text-gray-200 mt-3">Select your project details to calculate.</p>
+            <p class="text-sm mt-3">Approx. rate: <strong id="rateValue">—</strong></p>
+            <p class="text-sm">Area: <strong id="areaValue">1,200 sq. ft.</strong></p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4 mt-5">
+            <div>
+              <label for="leadName" class="block text-sm font-semibold mb-1">Your Name (optional)</label>
+              <input id="leadName" type="text" autocomplete="name" class="w-full border rounded-md px-3 py-3">
+            </div>
+            <div>
+              <label for="leadPhone" class="block text-sm font-semibold mb-1">Mobile Number (optional)</label>
+              <input id="leadPhone" type="tel" inputmode="tel" autocomplete="tel" class="w-full border rounded-md px-3 py-3">
+            </div>
+          </div>
+
+          <p class="text-xs text-gray-500 mt-4 leading-relaxed">Planning estimate only, not a quotation or commitment. Final pricing depends on site measurements, drawings, brands, materials, specifications, taxes and confirmed scope.</p>
+
+          <div class="flex flex-col sm:flex-row gap-3 mt-5">
+            <button id="updateBtn" type="button" class="flex-1 bg-goldBrand text-emeraldBrand px-6 py-3 rounded-md font-bold text-sm hover:bg-goldLight">Update Estimate</button>
+            <a id="waBtn" href="https://wa.me/919235261004" target="_blank" rel="noopener noreferrer" class="flex-1 text-center bg-emeraldBrand text-white px-6 py-3 rounded-md font-bold text-sm hover:bg-emeraldLight"><i class="fab fa-whatsapp mr-2"></i> Send Enquiry on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white py-20 border-y" id="contact">
+      <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12">
+        <div>
+          <span class="text-goldBrand uppercase text-xs tracking-widest font-bold">Where We Work</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3 mb-5">Interior Design &amp; Turnkey Projects in Lucknow</h2>
+          <p class="text-gray-600 leading-relaxed mb-4">Prospective Design And Build is an interior design and execution business based in Lucknow, Uttar Pradesh. The company works on residential homes, luxury villas, independent kothis, apartments, offices, retail showrooms and hospitality environments.</p>
+          <p class="text-gray-600 leading-relaxed mb-4">Project services may include space planning, design concepts, 3D visualisation, material and finish selection, modular work, site coordination, interior execution and handover, according to the agreed project scope.</p>
+          <p class="text-gray-600 leading-relaxed">For projects outside Lucknow, execution feasibility, travel, logistics and site coordination are assessed individually before a proposal is prepared.</p>
+        </div>
+        <div class="bg-offWhite border rounded-xl p-8">
+          <h3 class="font-serif text-2xl font-bold text-emeraldBrand mb-3">Discuss Your Interior Project</h3>
+          <p class="text-gray-600 text-sm mb-6">Share your location, property type, approximate area and requirements to begin a project discussion.</p>
+          <ul class="space-y-3 text-sm">
+            <li><i class="fas fa-phone text-goldBrand w-6"></i><a href="tel:+919235261004" class="hover:text-goldBrand">+91 92352 61004</a></li>
+            <li><i class="fas fa-envelope text-goldBrand w-6"></i><a href="mailto:info@prospectivedesignbuild.com" class="hover:text-goldBrand">info@prospectivedesignbuild.com</a></li>
+            <li><i class="fas fa-location-dot text-goldBrand w-6"></i>P Block, Alaknanda Apartment, Opposite DPS, Sector 4, Gomti Nagar Extension, Lucknow, Uttar Pradesh 226010, India</li>
+          </ul>
+          <a href="https://wa.me/919235261004" target="_blank" rel="noopener noreferrer" class="inline-flex mt-6 bg-emeraldBrand text-white px-6 py-3 rounded-md font-bold text-sm hover:bg-emeraldLight"><i class="fab fa-whatsapp mr-2"></i> WhatsApp Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 max-w-4xl mx-auto px-5" id="faq">
+      <div class="text-center mb-10">
+        <span class="text-goldBrand uppercase text-xs tracking-widest font-bold">Common Questions</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3">Frequently Asked Questions</h2>
         <div class="gold-line"></div>
       </div>
-      <div class="grid md:grid-cols-2 gap-8 items-start">
-        <div class="text-gray-600 leading-7">
-          <p>Prospective Design And Build is an interior design and execution business based in Lucknow, Uttar Pradesh. The company works on residential homes, luxury villas, independent kothis, apartments, offices, retail showrooms and hospitality environments.</p>
-          <p class="mt-4">Project services may include space planning, design concepts, 3D visualisation, material and finish selection, modular work, site coordination, interior execution and handover, according to the agreed project scope.</p>
-          <p class="mt-4">For projects outside Lucknow, execution feasibility, travel, logistics and site coordination are assessed individually before a proposal is prepared.</p>
-        </div>
-        <div class="bg-white rounded-xl border p-7 shadow-sm">
-          <h3 class="font-serif text-xl font-bold text-emeraldBrand mb-4">Discuss Your Interior Project</h3>
-          <p class="text-sm text-gray-600 mb-4">Share your location, property type, approximate area and requirements to begin a project discussion.</p>
-          <p class="text-sm mb-2"><i class="fas fa-phone text-goldBrand mr-2"></i><a href="tel:+919235261004" class="font-semibold hover:text-emeraldLight">+91 92352 61004</a></p>
-          <p class="text-sm mb-2"><i class="fas fa-envelope text-goldBrand mr-2"></i><a href="mailto:info@prospectivedesignbuild.com" class="font-semibold hover:text-emeraldLight">info@prospectivedesignbuild.com</a></p>
-          <p class="text-sm"><i class="fas fa-map-marker-alt text-goldBrand mr-2"></i>Gomti Nagar Extension, Lucknow, Uttar Pradesh 226010, India</p>
-          <a href="https://wa.me/919235261004" target="_blank" rel="noopener noreferrer" class="inline-flex mt-6 bg-emeraldBrand text-white px-5 py-3 rounded-md text-sm font-bold hover:bg-emeraldLight"><i class="fab fa-whatsapp mr-2"></i> WhatsApp Us</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="bg-white py-20" id="faq">
-      <div class="max-w-4xl mx-auto px-5">
-        <div class="text-center mb-12"><span class="text-goldBrand uppercase text-xs tracking-widest font-bold">Common Questions</span><h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3">Frequently Asked Questions</h2><div class="gold-line"></div></div>
-        <div class="space-y-4">
-          <details class="faq-item border rounded-xl p-5">
-            <summary class="font-bold text-emeraldBrand cursor-pointer flex justify-between gap-4">Which interior design services do you offer?<i class="fas fa-chevron-down mt-1 text-goldBrand"></i></summary>
-            <p class="text-sm text-gray-600 leading-6 mt-4">We offer residential interiors, luxury villa interiors, commercial interiors, hospitality interiors and complete turnkey interior design and execution, based on the agreed project scope.</p>
-          </details>
-          <details class="faq-item border rounded-xl p-5">
-            <summary class="font-bold text-emeraldBrand cursor-pointer flex justify-between gap-4">Do you provide turnkey interior services in Lucknow?<i class="fas fa-chevron-down mt-1 text-goldBrand"></i></summary>
-            <p class="text-sm text-gray-600 leading-6 mt-4">Yes. We provide coordinated interior design and execution services in Lucknow and consider projects in other locations across India, subject to project scope and feasibility.</p>
-          </details>
-          <details class="faq-item border rounded-xl p-5">
-            <summary class="font-bold text-emeraldBrand cursor-pointer flex justify-between gap-4">Do you undertake luxury villa and independent home projects?<i class="fas fa-chevron-down mt-1 text-goldBrand"></i></summary>
-            <p class="text-sm text-gray-600 leading-6 mt-4">Yes. Project services can include space planning, design concepts, 3D visualisation, material selection, execution coordination and handover, according to the agreed scope.</p>
-          </details>
-          <details class="faq-item border rounded-xl p-5">
-            <summary class="font-bold text-emeraldBrand cursor-pointer flex justify-between gap-4">Is the online cost estimate a final quotation?<i class="fas fa-chevron-down mt-1 text-goldBrand"></i></summary>
-            <p class="text-sm text-gray-600 leading-6 mt-4">No. It is an indicative planning figure. A detailed estimate requires site measurements, drawings, material specifications, brand selections and a confirmed scope of work.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="bg-[#02271B] text-white pt-14 pb-8">
-    <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-3 gap-10">
-      <div>
-        <div class="font-serif text-2xl font-bold text-goldBrand">PROSPECTIVE</div>
-        <p class="text-xs tracking-[.2em] uppercase mt-1">Design And Build</p>
-        <p class="text-sm text-gray-300 leading-6 mt-5">Interior design, architectural planning and turnkey execution for residential, commercial and hospitality spaces.</p>
-      </div>
-      <div>
-        <h2 class="font-bold text-goldLight mb-4">Quick Links</h2>
-        <div class="grid grid-cols-2 gap-3 text-sm text-gray-300">
-          <a href="/about.html" class="hover:text-goldBrand">About Us</a><a href="/services.html" class="hover:text-goldBrand">Services</a>
-          <a href="/portfolio.html" class="hover:text-goldBrand">Our Projects</a><a href="/review.html" class="hover:text-goldBrand">Reviews</a>
-          <a href="/contact.html" class="hover:text-goldBrand">Contact</a><a href="#calculator" class="hover:text-goldBrand">Cost Estimator</a>
-        </div>
-      </div>
-      <div>
-        <h2 class="font-bold text-goldLight mb-4">Contact</h2>
-        <p class="text-sm text-gray-300 mb-3"><i class="fas fa-phone text-goldBrand mr-2"></i><a href="tel:+919235261004">+91 92352 61004</a></p>
-        <p class="text-sm text-gray-300 mb-3"><i class="fas fa-envelope text-goldBrand mr-2"></i><a href="mailto:info@prospectivedesignbuild.com">info@prospectivedesignbuild.com</a></p>
-        <p class="text-sm text-gray-300">Gomti Nagar Extension, Lucknow, Uttar Pradesh, India</p>
-        <a href="https://wa.me/919235261004" target="_blank" rel="noopener noreferrer" class="inline-flex mt-5 text-goldLight hover:text-white"><i class="fab fa-whatsapp mr-2"></i> WhatsApp</a>
-      </div>
-    </div>
-    <div class="max-w-7xl mx-auto px-5 mt-10 pt-6 border-t border-white/15 flex flex-col sm:flex-row justify-between gap-3 text-xs text-gray-400">
-      <p>© <span id="year"></span> Prospective Design And Build. All rights reserved.</p>
-      <p>Interior Design &amp; Turnkey Execution | Lucknow, India</p>
-    </div>
-  </footer>
-
-  <script>
-    // IMPORTANT: These are illustrative sample rates, not confirmed company quotations.
-    // Keep them clearly labelled as planning assumptions until the business approves final rates.
-    const estimatorRates = {
-      residential: { standard: 1400, premium: 2200, luxury: 3200 },
-      villa:       { standard: 1700, premium: 2700, luxury: 4000 },
-      commercial:  { standard: 1300, premium: 2100, luxury: 3100 },
-      hospitality: { standard: 1800, premium: 2900, luxury: 4300 }
-    };
-
-    const scopeAddOns = {
-      modular: 0.12,
-      wardrobe: 0.10,
-      ceiling: 0.08,
-      flooring: 0.12,
-      civil: 0.10,
-      design: 0.06
-    };
-
-    let currentEstimate = null;
-
-    function trackEvent(eventName, parameters = {}) {
-      if (typeof window.gtag === 'function') {
-        window.gtag('event', eventName, parameters);
-      }
-    }
-
-    function money(value) {
-      return new Intl.NumberFormat('en-IN', {
-        style: 'currency',
-        currency: 'INR',
-        maximumFractionDigits: 0
-      }).format(value);
-    }
-
-    function calculateEstimate() {
-      const type = document.getElementById('projectType').value;
-      const grade = document.getElementById('finishGrade').value;
-      const areaInput = document.getElementById('area');
-      const area = Number(areaInput.value);
-      const message = document.getElementById('formMessage');
-
-      if (!Number.isFinite(area) || area < 100 || area > 100000) {
-        message.textContent = 'Please enter an area between 100 and 100,000 sq. ft.';
-        document.getElementById('estimateAmount').textContent = '₹—';
-        document.getElementById('estimateRange').textContent = 'Enter a valid project area.';
-        document.getElementById('rateDisplay').textContent = '—';
-        document.getElementById('areaDisplay').textContent = '—';
-        currentEstimate = null;
-        return false;
-      }
-
-      message.textContent = '';
-      const selected = [...document.querySelectorAll('#scopeOptions input:checked')].map(el => el.value);
-      const baseRate = estimatorRates[type][grade];
-      const scopeFactor = selected.reduce((sum, key) => sum + (scopeAddOns[key] || 0), 0);
-      const effectiveRate = baseRate * (1 + scopeFactor);
-      const subtotal = area * effectiveRate;
-      const low = subtotal * 0.90;
-      const high = subtotal * 1.10;
-
-      currentEstimate = { type, grade, area, selected, baseRate, effectiveRate, low, high, midpoint: subtotal };
-      document.getElementById('estimateAmount').textContent = money(subtotal);
-      document.getElementById('estimateRange').textContent = 'Indicative range: ' + money(low) + ' – ' + money(high);
-      document.getElementById('rateDisplay').textContent = money(effectiveRate) + ' / sq. ft.';
-      document.getElementById('areaDisplay').textContent = area.toLocaleString('en-IN') + ' sq. ft.';
-      return true;
-    }
-
-    const menuButton = document.getElementById('menuButton');
-    const mobileMenu = document.getElementById('mobileMenu');
-
-    function closeMobileMenu() {
-      mobileMenu.classList.add('hidden');
-      menuButton.setAttribute('aria-expanded', 'false');
-      menuButton.setAttribute('aria-label', 'Open navigation menu');
-      menuButton.innerHTML = '<i class="fas fa-bars" aria-hidden="true"></i>';
-    }
-
-    menuButton.addEventListener('click', () => {
-      const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
-      if (isExpanded) {
-        closeMobileMenu();
-      } else {
-        mobileMenu.classList.remove('hidden');
-        menuButton.setAttribute('aria-expanded', 'true');
-        menuButton.setAttribute('aria-label', 'Close navigation menu');
-        menuButton.innerHTML = '<i class="fas fa-xmark" aria-hidden="true"></i>';
-      }
-    });
-
-    mobileMenu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', closeMobileMenu);
-    });
-
-    document.addEventListener('keydown', event => {
-      if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
-        closeMobileMenu();
-        menuButton.focus();
-      }
-    });
-
-    ['projectType', 'finishGrade', 'area'].forEach(id => {
-      document.getElementById(id).addEventListener('input', calculateEstimate);
-      document.getElementById(id).addEventListener('change', calculateEstimate);
-    });
-    document.querySelectorAll('#scopeOptions input').forEach(el => {
-      el.addEventListener('change', calculateEstimate);
-    });
-
-    document.getElementById('calculateButton').addEventListener('click', () => {
-      if (calculateEstimate()) {
-        trackEvent('calculate_estimate', {
-          project_type: document.getElementById('projectType').value,
-          finish_grade: document.getElementById('finishGrade').value
-        });
-      }
-    });
-
-    // Track consultation / WhatsApp CTA clicks without recording personal form data.
-    document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
-      link.addEventListener('click', () => {
-        trackEvent('whatsapp_click', { link_text: (link.textContent || 'WhatsApp').trim().slice(0, 60) });
+      <div class="space-y-3">
+        <details class="faq-item bg-white border rounded-lg p-5">
+          <summary class="flex justify-between items-center font-semibold text-emeraldBrand">Which interior design services do you offer? <i class="fas fa-chevron-down text-xs text-goldBrand transition-transform"></i></summary>
+          <p class="text-gray-600 text-sm leading-relaxed mt-3">We offer residential interiors, luxury villa interiors, commercial interiors, hospitality interiors and complete turnkey interior design and execution, based on the agreed project scope.</p>
+        </details>
+        <details class="faq-item bg-white border rounded-lg p-5">
+          <summary class="flex justify-between items-center font-semibold text-emeraldBrand">Do you provide turnkey interior services in Lucknow? <i class="fas fa-chevron-down text-xs text-goldBrand transition-transform"></i></summary>
+          <p class="text-gray-600 text-sm leading-relaxed mt-3">Yes. We provide coordinated interior design and execution services in Lucknow and consider projects in other locations across India, subject to project scope and feasibility.</p>
+        </details>
+        <details class="faq-item bg-white border rounded-lg p-5">    
+          <script>
+    // ===== Mobile menu =====
+    (function () {
+      var btn = document.getElementById('menuButton');
+      var menu = document.getElementById('mobileMenu');
+      btn.addEventListener('click', function () {
+        var open = menu.classList.toggle('hidden') === false;
+        btn.setAttribute('aria-expanded', String(open));
       });
-    });
+      menu.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          menu.classList.add('hidden');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
 
-    document.getElementById('whatsappEstimate').addEventListener('click', () => {
-      if (!calculateEstimate()) return;
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-      const name = document.getElementById('clientName').value.trim();
-      const phone = document.getElementById('clientPhone').value.trim();
-      const location = document.getElementById('location').value.trim() || 'Not specified';
-      const normalizedPhone = phone.replace(/\D/g, '');
+    // ===== Cost estimator =====
+    // YAHAN APNE ASLI RATE DAALEIN (Rs per sq ft, sabhi components ke saath total rate)
+    var RATES = {
+      residential: { essential: 1500, premium: 2200, luxury: 3200 },
+      villa:       { essential: 1800, premium: 2800, luxury: 4200 },
+      commercial:  { essential: 1400, premium: 2000, luxury: 3000 },
+      hospitality: { essential: 1800, premium: 2600, luxury: 3800 }
+    };
+    // Har component ka hissa (total 1.00 hona chahiye)
+    var WEIGHTS = { kitchen: 0.22, wardrobe: 0.22, ceiling: 0.14, flooring: 0.18, civil: 0.14, design: 0.10 };
+    // Location ke hisaab se factor
+    var LOCATION_FACTOR = { lucknow: 1.0, up: 1.05, india: 1.10 };
+    // Estimate range: +/- 10%
+    var RANGE = 0.10;
 
-      if (phone && !/^(?:91)?[6-9]\d{9}$/.test(normalizedPhone)) {
-        document.getElementById('formMessage').textContent = 'Please enter a valid 10-digit Indian mobile number, including +91 only if needed.';
-        document.getElementById('clientPhone').focus();
+    function inr(n) {
+      if (n >= 10000000) return '₹' + (n / 10000000).toFixed(2) + ' Cr';
+      if (n >= 100000) return '₹' + (n / 100000).toFixed(2) + ' Lakh';
+      return '₹' + Math.round(n).toLocaleString('en-IN');
+    }
+
+    function calc() {
+      var type = document.getElementById('projectType').value;
+      var finish = document.getElementById('finish').value;
+      var loc = document.getElementById('location').value;
+      var area = parseFloat(document.getElementById('area').value);
+      var valueEl = document.getElementById('estimateValue');
+      var noteEl = document.getElementById('estimateNote');
+      var rateEl = document.getElementById('rateValue');
+      var areaEl = document.getElementById('areaValue');
+      var wa = document.getElementById('waBtn');
+
+      if (!area || area < 100) {
+        valueEl.textContent = '₹—';
+        noteEl.textContent = 'Please enter an area of at least 100 sq. ft.';
+        rateEl.textContent = '—';
         return;
       }
 
-      const typeNames = {
-        residential: 'Residential / Apartment',
-        villa: 'Luxury Villa / Independent Kothi',
-        commercial: 'Commercial / Office / Showroom',
-        hospitality: 'Hospitality / Restaurant / Guest House'
-      };
-      const gradeNames = { standard: 'Essential', premium: 'Premium', luxury: 'Luxury' };
-      const scopeNames = {
-        modular: 'Modular kitchen & storage',
-        wardrobe: 'Wardrobes & furniture',
-        ceiling: 'False ceiling & lighting',
-        flooring: 'Flooring & wall finishes',
-        civil: 'Civil & electrical modifications',
-        design: 'Design & 3D visualisation'
-      };
-
-      const scopeText = currentEstimate.selected.length
-        ? currentEstimate.selected.map(key => scopeNames[key]).join(', ')
-        : 'No optional components selected';
-
-      const enquiryText = [
-        'Hello Prospective Design And Build, I would like to discuss an interior project.',
-        name ? 'Name: ' + name : '',
-        phone ? 'Mobile: ' + phone : '',
-        'Project: ' + typeNames[currentEstimate.type],
-        'Finish: ' + gradeNames[currentEstimate.grade],
-        'Area: ' + currentEstimate.area.toLocaleString('en-IN') + ' sq. ft.',
-        'Location: ' + location,
-        'Required components: ' + scopeText,
-        'Indicative budget: ' + money(currentEstimate.low) + ' to ' + money(currentEstimate.high),
-        'Please contact me to discuss the detailed scope and quotation.'
-      ].filter(Boolean).join('\n');
-
-      trackEvent('generate_lead', {
-        project_type: currentEstimate.type,
-        finish_grade: currentEstimate.grade,
-        area_sqft: currentEstimate.area
+      var share = 0;
+      var chosen = [];
+      document.querySelectorAll('.comp:checked').forEach(function (c) {
+        share += WEIGHTS[c.value];
+        chosen.push(c.parentElement.textContent.trim());
       });
 
-      const whatsappUrl = 'https://wa.me/919235261004?text=' + encodeURIComponent(enquiryText);
-      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
-    });
+      if (share === 0) {
+        valueEl.textContent = '₹—';
+        noteEl.textContent = 'Select at least one work component.';
+        rateEl.textContent = '—';
+        return;
+      }
 
-    document.getElementById('year').textContent = new Date().getFullYear();
-    calculateEstimate();
+      var rate = RATES[type][finish] * share * LOCATION_FACTOR[loc];
+      var total = rate * area;
+      valueEl.textContent = inr(total * (1 - RANGE)) + ' – ' + inr(total * (1 + RANGE));
+      noteEl.textContent = 'Indicative range for the selected scope.';
+      rateEl.textContent = '₹' + Math.round(rate).toLocaleString('en-IN') + ' / sq. ft.';
+      areaEl.textContent = area.toLocaleString('en-IN') + ' sq. ft.';
+
+      var name = document.getElementById('leadName').value.trim();
+      var phone = document.getElementById('leadPhone').value.trim();
+      var typeText = document.getElementById('projectType').selectedOptions[0].textContent;
+      var finishText = document.getElementById('finish').selectedOptions[0].textContent;
+      var locText = document.getElementById('location').selectedOptions[0].textContent;
+      var msg = 'Hello Prospective Design And Build, I would like to discuss a project.\n' +
+        (name ? 'Name: ' + name + '\n' : '') +
+        (phone ? 'Mobile: ' + phone + '\n' : '') +
+        'Project: ' + typeText + '\n' +
+        'Finish: ' + finishText + '\n' +
+        'Area: ' + area + ' sq. ft.\n' +
+        'Location: ' + locText + '\n' +
+        'Scope: ' + chosen.join(', ') + '\n' +
+        'Indicative estimate: ' + valueEl.textContent;
+      wa.href = 'https://wa.me/919235261004?text=' + encodeURIComponent(msg);
+    }
+
+    ['projectType', 'finish', 'location', 'area', 'leadName', 'leadPhone'].forEach(function (id) {
+      var el = document.getElementById(id);
+      el.addEventListener('input', calc);
+      el.addEventListener('change', calc);
+    });
+    document.querySelectorAll('.comp').forEach(function (c) { c.addEventListener('change', calc); });
+    document.getElementById('updateBtn').addEventListener('click', calc);
+    calc();
   </script>
 </body>
-</html>
+        </html></section>
