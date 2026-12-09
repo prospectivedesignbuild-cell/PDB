@@ -21,7 +21,10 @@ const validPayload = {
 
 function setup(overrides: Partial<IntakeDependencies> = {}) {
   let consumed = 0;
-  let inserted = 0;
+  let insertCalls = 0;
+  let created = 0;
+
+  const savedSubmissions = new Map<string, string>();
 
   const deps: IntakeDependencies = {
     getEnv(name) {
@@ -43,14 +46,26 @@ function setup(overrides: Partial<IntakeDependencies> = {}) {
     },
 
     async insertLead(lead) {
-      inserted++;
+      insertCalls++;
+
       if (overrides.insertLead) {
         return overrides.insertLead(lead);
       }
-      return {
-        id: "00000000-0000-4000-8000-000000000001",
-        duplicate: false,
-      };
+
+      const existingId = savedSubmissions.get(lead.submission_id);
+
+      if (existingId) {
+        return { id: existingId, duplicate: true };
+      }
+
+      created++;
+
+      const id =
+        `00000000-0000-4000-8000-${String(created).padStart(12, "0")}`;
+
+      savedSubmissions.set(lead.submission_id, id);
+
+      return { id, duplicate: false };
     },
 
     async hmac(_secret, value) {
@@ -63,7 +78,7 @@ function setup(overrides: Partial<IntakeDependencies> = {}) {
 
   return {
     handler: createLeadCaptureHandler(deps),
-    stats: () => ({ consumed, inserted }),
+    stats: () => ({ consumed, insertCalls, created }),
   };
 }
 
@@ -121,7 +136,11 @@ Deno.test("invalid JSON and oversized body are rejected before database use", as
   });
 
   assertEquals((await result.handler(post(large))).status, 413);
-  assertEquals(result.stats(), { consumed: 0, inserted: 0 });
+  assertEquals(result.stats(), {
+    consumed: 0,
+    insertCalls: 0,
+    created: 0,
+  });
 });
 
 Deno.test("honeypot returns generic success without rate limit or database call", async () => {
@@ -135,7 +154,11 @@ Deno.test("honeypot returns generic success without rate limit or database call"
   );
 
   assertEquals(response.status, 202);
-  assertEquals(result.stats(), { consumed: 0, inserted: 0 });
+  assertEquals(result.stats(), {
+    consumed: 0,
+    insertCalls: 0,
+    created: 0,
+  });
 });
 
 Deno.test("invalid source and missing contact are rejected", async () => {
@@ -159,7 +182,11 @@ Deno.test("invalid source and missing contact are rejected", async () => {
     400,
   );
 
-  assertEquals(result.stats(), { consumed: 0, inserted: 0 });
+  assertEquals(result.stats(), {
+    consumed: 0,
+    insertCalls: 0,
+    created: 0,
+  });
 });
 
 Deno.test("valid email and phone submissions reach persistence", async () => {
@@ -181,30 +208,41 @@ Deno.test("valid email and phone submissions reach persistence", async () => {
 
   assertEquals(emailResponse.status, 201);
   assertEquals(phoneResponse.status, 201);
-  assertEquals(result.stats(), { consumed: 2, inserted: 2 });
+  assertEquals(result.stats(), {
+    consumed: 2,
+    insertCalls: 2,
+    created: 2,
+  });
 });
 
-Deno.test("duplicate submission returns success without creating a second lead", async () => {
-  const result = setup({
-    async insertLead() {
-      return {
-        id: "00000000-0000-4000-8000-000000000001",
-        duplicate: true,
-      };
-    },
-  });
+Deno.test("same submission ID twice creates only one lead", async () => {
+  const result = setup();
 
-  const response = await result.handler(
+  const firstResponse = await result.handler(
     post(JSON.stringify(validPayload)),
   );
 
-  assertEquals(response.status, 200);
-  assertEquals(await response.json(), {
+  const secondResponse = await result.handler(
+    post(JSON.stringify(validPayload)),
+  );
+
+  assertEquals(firstResponse.status, 201);
+  assertEquals(await firstResponse.json(), {
+    ok: true,
+    duplicate: false,
+  });
+
+  assertEquals(secondResponse.status, 200);
+  assertEquals(await secondResponse.json(), {
     ok: true,
     duplicate: true,
   });
 
-  assertEquals(result.stats(), { consumed: 1, inserted: 1 });
+  assertEquals(result.stats(), {
+    consumed: 2,
+    insertCalls: 2,
+    created: 1,
+  });
 });
 
 Deno.test("rate limit rejects request without inserting", async () => {
@@ -219,7 +257,11 @@ Deno.test("rate limit rejects request without inserting", async () => {
   );
 
   assertEquals(response.status, 429);
-  assertEquals(result.stats(), { consumed: 1, inserted: 0 });
+  assertEquals(result.stats(), {
+    consumed: 1,
+    insertCalls: 0,
+    created: 0,
+  });
 });
 
 Deno.test("rate-limit and database failures fail closed without leaking details", async () => {
