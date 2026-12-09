@@ -16,6 +16,7 @@ export type LeadIntake = {
   submission_id: string;
   campaign_source: string | null;
   campaign_name: string | null;
+  campaign_id: string | null;
   landing_page: string | null;
   referrer_url: string | null;
   utm_source: string | null;
@@ -37,9 +38,13 @@ export class IntakeValidationError extends Error {
 
 function field(value: unknown, key: string, max: number): string | null {
   if (value === undefined || value === null || value === "") return null;
-  if (typeof value !== "string") throw new IntakeValidationError(`invalid_${key}`);
+  if (typeof value !== "string") {
+    throw new IntakeValidationError(`invalid_${key}`);
+  }
   const normalized = value.trim();
-  if (normalized.length > max) throw new IntakeValidationError(`invalid_${key}`);
+  if (normalized.length > max) {
+    throw new IntakeValidationError(`invalid_${key}`);
+  }
   return normalized || null;
 }
 
@@ -53,9 +58,11 @@ function safeReferrer(value: unknown): string | null {
 
   try {
     const url = new URL(raw);
+
     if (url.protocol !== "https:" && url.protocol !== "http:") {
       throw new IntakeValidationError("invalid_referrer_url");
     }
+
     return `${url.origin}${url.pathname}`.slice(0, 2048);
   } catch (error) {
     if (error instanceof IntakeValidationError) throw error;
@@ -63,7 +70,10 @@ function safeReferrer(value: unknown): string | null {
   }
 }
 
-export function validateLeadIntake(value: unknown, now = new Date()): LeadIntake {
+export function validateLeadIntake(
+  value: unknown,
+  now = new Date(),
+): LeadIntake {
   if (!value || typeof value !== "object" || Array.isArray(value)) {
     throw new IntakeValidationError("invalid_json");
   }
@@ -76,6 +86,7 @@ export function validateLeadIntake(value: unknown, now = new Date()): LeadIntake
   }
 
   const submissionId = field(input.submission_id, "submission_id", 36);
+
   if (!submissionId || !isUuidV1ToV5(submissionId)) {
     throw new IntakeValidationError("invalid_submission_id");
   }
@@ -106,11 +117,16 @@ export function validateLeadIntake(value: unknown, now = new Date()): LeadIntake
     full_name: fullName,
     email,
     phone,
-    project_requirements: field(input.project_requirements, "project_requirements", MAX_TEXT),
+    project_requirements: field(
+      input.project_requirements,
+      "project_requirements",
+      MAX_TEXT,
+    ),
     source: source as LeadIntake["source"],
     submission_id: submissionId.toLowerCase(),
     campaign_source: campaign("campaign_source"),
     campaign_name: campaign("campaign_name"),
+    campaign_id: campaign("campaign_id"),
     landing_page: campaign("landing_page", 2048),
     referrer_url: safeReferrer(input.referrer_url),
     utm_source: campaign("utm_source"),
@@ -132,6 +148,14 @@ export function parseContentLength(value: string | null): number | null {
 
 export function normalizeClientIp(header: string | null): string | null {
   const candidate = header?.split(",", 1)[0]?.trim();
-  if (!candidate || candidate.length > 64 || /[\s\u0000-\u001f]/.test(candidate)) return null;
+
+  if (
+    !candidate ||
+    candidate.length > 64 ||
+    /[\s\u0000-\u001f]/.test(candidate)
+  ) {
+    return null;
+  }
+
   return candidate;
 }
