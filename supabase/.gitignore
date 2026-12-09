@@ -1,0 +1,5 @@
+# Local Supabase credentials and environment files must not be committed.
+.env.local
+.env
+.env.*
+!.env.example

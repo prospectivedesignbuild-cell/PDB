@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <title>PDB Lead Management</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="../index.html" aria-label="Prospective Design and Build home">PDB <span>Lead Management</span></a><button id="logout" class="button secondary hidden" type="button">Log out</button></header>
+  <main class="wrap">
+    <section id="setup" class="panel">
+      <h1>Connect your development project</h1>
+      <p>Enter the Supabase project URL and public anon/publishable key from your project settings. These are browser-safe values. Never enter a service-role key here.</p>
+      <form id="setup-form">
+        <label>Supabase project URL<input id="project-url" type="url" placeholder="https://your-project.supabase.co" required autocomplete="url"></label>
+        <label>Public anon / publishable key<input id="anon-key" type="password" required autocomplete="off"></label>
+        <button class="button" type="submit">Continue</button>
+      </form>
+      <p class="hint">Values and login session are kept only in this browser tab/session. Configure a separate development project; this dashboard does not connect to production by default.</p>
+    </section>
+
+    <section id="login" class="panel hidden">
+      <h1>Admin sign in</h1><p>Only accounts with trusted <code>app_metadata.role = pdb_admin</code> can view CRM data.</p>
+      <form id="login-form">
+        <label>Email<input id="email" type="email" required autocomplete="username"></label>
+        <label>Password<input id="password" type="password" required autocomplete="current-password"></label>
+        <button class="button" type="submit">Sign in</button>
+      </form><p id="login-error" class="error" role="alert"></p>
+    </section>
+
+    <section id="app" class="hidden">
+      <div class="page-heading"><div><p class="eyebrow">PRIVATE CRM</p><h1>Lead dashboard</h1></div><p id="identity" class="hint"></p></div>
+      <section id="metrics" class="metrics" aria-label="Lead totals"></section>
+      <section class="panel filters">
+        <label>Search name, phone, email<input id="search" type="search" placeholder="Search leads"></label>
+        <label>Source<select id="source-filter"><option value="">All sources</option><option value="facebook_ads">Facebook Ads</option><option value="instagram_ads">Instagram Ads</option><option value="instagram_organic">Instagram Organic</option><option value="facebook_organic">Facebook Organic</option><option value="linkedin">LinkedIn</option><option value="youtube">YouTube</option><option value="google_business_profile">Google Business Profile</option><option value="google_organic">Google Organic</option></select></label>
+        <label>From<input id="date-from" type="date"></label><label>To<input id="date-to" type="date"></label>
+        <button id="refresh" class="button secondary" type="button">Refresh</button>
+      </section>
+      <div id="status" class="hint" role="status"></div>
+      <section class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>Name</th><th>Contact</th><th>Source / campaign</th><th>Status</th><th>Temperature</th><th>Created</th><th></th></tr></thead><tbody id="lead-rows"></tbody></table></div></section>
+      <section class="panel"><h2>Campaign and UTM analytics</h2><p class="hint">Aggregated from the filtered lead set. Ad spend and return-on-ad-spend are not reported until verified spend imports are configured.</p><div class="table-scroll"><table><thead><tr><th>Campaign / UTM</th><th>Source</th><th>Leads</th><th>Won</th></tr></thead><tbody id="campaign-rows"></tbody></table></div></section>
+    </section>
+    <dialog id="lead-dialog" class="panel dialog"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="lead-detail"></div></dialog>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

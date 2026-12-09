@@ -2,3 +2,19 @@ project_id = "pdb-lead-management"
 
 [functions.lead-capture]
 verify_jwt = false
+
+[functions.email-notification]
+verify_jwt = true
+
+[functions.whatsapp-notification]
+verify_jwt = true
+
+# Webhook scaffolds return 501 and do not ingest or store provider data.
+[functions.meta-webhook]
+verify_jwt = false
+
+[functions.linkedin-webhook]
+verify_jwt = false
+
+[functions.other-webhook]
+verify_jwt = false
