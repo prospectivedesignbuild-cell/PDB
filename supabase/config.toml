@@ -1,0 +1,4 @@
+project_id = "pdb-lead-management"
+
+[functions.lead-capture]
+verify_jwt = false
