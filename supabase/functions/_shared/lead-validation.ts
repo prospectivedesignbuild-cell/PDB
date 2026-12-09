@@ -38,29 +38,17 @@ function field(value: unknown, key: string, max: number): string | null {
 }
 
 export function validateLeadIntake(value: unknown, now = new Date()): LeadIntake {
-  if (!value || typeof value !== "object" || Array.isArray(value)) {
-    throw new IntakeValidationError("invalid_json");
-  }
+  if (!value || typeof value !== "object" || Array.isArray(value)) throw new IntakeValidationError("invalid_json");
   const input = value as Record<string, unknown>;
   const source = field(input.source, "source", 40);
-  if (!source || !ALLOWED_WEBSITE_SOURCES.has(source)) {
-    throw new IntakeValidationError("unsupported_source");
-  }
+  if (!source || !ALLOWED_WEBSITE_SOURCES.has(source)) throw new IntakeValidationError("unsupported_source");
   const fullName = field(input.full_name, "full_name", 160);
   const email = field(input.email, "email", 320)?.toLowerCase() ?? null;
   const phone = field(input.phone, "phone", 40);
-  if (!fullName || (!email && !phone)) {
-    throw new IntakeValidationError("name_and_contact_required");
-  }
-  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    throw new IntakeValidationError("invalid_email");
-  }
-  if (phone && !/^[+\d][\d ()-]{5,39}$/.test(phone)) {
-    throw new IntakeValidationError("invalid_phone");
-  }
-  if (input.consent_to_contact !== true) {
-    throw new IntakeValidationError("consent_required");
-  }
+  if (!fullName || (!email && !phone)) throw new IntakeValidationError("name_and_contact_required");
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new IntakeValidationError("invalid_email");
+  if (phone && !/^\+?[\d ()-]{6,40}$/.test(phone)) throw new IntakeValidationError("invalid_phone");
+  if (input.consent_to_contact !== true) throw new IntakeValidationError("consent_required");
 
   const campaign = (key: string, max = 200) => field(input[key], key, max);
   return {
@@ -90,9 +78,6 @@ export function parseContentLength(value: string | null): number | null {
 }
 
 export function normalizeClientIp(header: string | null): string | null {
-  // Supabase's trusted gateway must overwrite X-Forwarded-For. Fail closed if
-  // the request does not contain a plausible first address; never share a
-  // single "unknown" rate-limit bucket across all visitors.
   const candidate = header?.split(",", 1)[0]?.trim();
   if (!candidate || candidate.length > 64 || /[\s\u0000-\u001f]/.test(candidate)) return null;
   return candidate;
