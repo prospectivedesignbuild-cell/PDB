@@ -23,10 +23,10 @@ select is(
 );
 
 select throws_ok(
-  $$select count(*) from public.email_outbox$$,
+  $$select count(*) from public.leads$$,
   '42501',
   null,
-  'anonymous users cannot read email outbox'
+  'anonymous users cannot read leads'
 );
 
 -- Authenticated user without trusted admin claim
