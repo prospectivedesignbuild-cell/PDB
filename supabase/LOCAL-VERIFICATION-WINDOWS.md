@@ -116,7 +116,7 @@ supabase functions serve lead-capture --no-verify-jwt
 Do not commit the local key or put it in a browser. In a second PowerShell window, send synthetic requests. The JSON file body can use the fictional test values below; add `content-length` automatically by Invoke-RestMethod:
 
 ```powershell
-$body = @{ full_name='Demo Contact'; email='test@example.invalid'; source='google_organic'; consent_to_contact=$true } | ConvertTo-Json
+$body = @{ full_name='Demo Contact'; email='test@example.invalid'; source='google_organic'; submission_id='00000000-0000-4000-8000-000000000001'; consent_to_contact=$true } | ConvertTo-Json
 Invoke-WebRequest -Method Post -Uri 'http://127.0.0.1:54321/functions/v1/lead-capture' -Headers @{ Origin='http://localhost:3000'; 'X-Forwarded-For'='203.0.113.42' } -ContentType 'application/json' -Body $body
 ```
 
