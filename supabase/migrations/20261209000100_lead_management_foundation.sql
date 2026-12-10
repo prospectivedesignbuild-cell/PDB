@@ -143,7 +143,7 @@ grant select, insert, update on public.leads to authenticated;
 grant select, insert on public.customer_interactions to authenticated;
 grant select on public.ad_spend_daily to authenticated;
 
- drop policy if exists "PDB admins manage leads" on public.leads;
+drop policy if exists "PDB admins manage leads" on public.leads;
 create policy "PDB admins manage leads" on public.leads
 for all to authenticated using (public.is_pdb_admin()) with check (public.is_pdb_admin());
 
@@ -170,7 +170,7 @@ as $$
 declare
   current_count integer;
 begin
-  if auth.role() <> 'service_role' then
+  if auth.role() is distinct from 'service_role' then
     raise exception 'not authorized';
   end if;
   if p_key_hash is null or length(p_key_hash) <> 64 or p_limit < 1 or p_limit > 100 then
