@@ -68,11 +68,11 @@
     <header class="bg-emeraldBrand text-offWhite sticky top-0 z-50 border-b border-goldBrand/30">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
 
-            <a href="/" class="font-serif text-xl sm:text-2xl font-bold tracking-wide text-goldBrand">
+            <a href="/" class="shrink-0 font-serif text-base sm:text-2xl font-bold tracking-wide text-goldBrand">
                 Prospective Design And Build
             </a>
 
-            <nav class="hidden md:flex items-center gap-6 text-sm">
+            <nav class="hidden xl:flex items-center gap-6 text-sm">
                 <a href="/">Home</a>
                 <a href="#configurations">2/3/4 BHK &amp; Penthouse</a>
                 <a href="luxury-villa-interior-design.html">Villa</a>
@@ -82,10 +82,28 @@
                 <a href="contact.html" class="bg-goldBrand text-emeraldBrand font-semibold px-4 py-2 rounded">Get Quote</a>
             </nav>
 
-            <a href="tel:+919235261004" class="md:hidden bg-goldBrand text-emeraldBrand font-semibold px-3 py-1.5 rounded text-sm">
-                <i class="fa-solid fa-phone mr-1"></i>Call Now
-            </a>
+            <div class="flex shrink-0 items-center gap-2 xl:hidden">
+                <a href="tel:+919235261004" class="hidden sm:inline-flex bg-goldBrand text-emeraldBrand font-semibold px-3 py-1.5 rounded text-sm">
+                    <i class="fa-solid fa-phone mr-1"></i>Call Now
+                </a>
+                <button type="button" class="p-2 text-goldBrand text-2xl" aria-label="Toggle navigation menu" aria-controls="mobileMenu" aria-expanded="false" onclick="var menu = document.getElementById('mobileMenu'); var open = menu.classList.toggle('hidden') === false; this.setAttribute('aria-expanded', String(open));">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
         </div>
+        <nav id="mobileMenu" aria-label="Mobile navigation" class="hidden xl:hidden border-t border-goldBrand/30 bg-emeraldBrand px-6 py-4 text-sm">
+            <div class="flex flex-col gap-3">
+                <a href="/">Home</a>
+                <a href="#configurations">2/3/4 BHK &amp; Penthouse</a>
+                <a href="luxury-villa-interior-design.html">Villa</a>
+                <a href="turnkey-interior-solutions.html">Turnkey</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="review.html">Reviews</a>
+                <a href="contact.html">Contact</a>
+                <a href="tel:+919235261004">Call Now</a>
+                <a href="#inquiry-form" class="font-semibold text-goldBrand">Get Quote</a>
+            </div>
+        </nav>
     </header>
 
     <!-- Hero Section -->

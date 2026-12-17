@@ -56,7 +56,7 @@
                 </div>
             </a>
 
-            <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium">
+            <nav class="hidden xl:flex items-center space-x-6 text-sm font-medium">
                 <a href="index.html" class="hover:text-goldBrand transition">Home</a>
                 <a href="about.html" class="hover:text-goldBrand transition">About Prospective</a>
                 <div class="relative group">
@@ -79,13 +79,13 @@
                 <a href="https://g.page/r/CVUU-fzeguSPEBE/review" target="_blank" rel="noopener" class="hidden sm:inline-flex items-center bg-goldBrand text-emeraldBrand px-4 py-2.5 rounded-md text-xs sm:text-sm font-bold hover:bg-goldLight transition shadow-md">
                     <i class="fab fa-google mr-1.5"></i> Write Review
                 </a>
-                <button onclick="document.getElementById('mobileMenu').classList.toggle('hidden')" class="lg:hidden text-goldBrand text-2xl p-2 focus:outline-none" aria-label="Toggle Menu">
+                <button type="button" onclick="var menu = document.getElementById('mobileMenu'); var open = menu.classList.toggle('hidden') === false; this.setAttribute('aria-expanded', String(open));" class="xl:hidden shrink-0 text-goldBrand text-2xl p-2 focus:outline-none" aria-label="Toggle navigation menu" aria-controls="mobileMenu" aria-expanded="false">
                     <i class="fas fa-bars"></i>
                 </button>
             </div>
         </div>
 
-        <div id="mobileMenu" class="hidden lg:hidden bg-emeraldBrand border-t border-goldBrand/20 px-6 py-4 space-y-2.5 text-sm">
+        <nav id="mobileMenu" aria-label="Mobile navigation" class="hidden xl:hidden bg-emeraldBrand border-t border-goldBrand/20 px-6 py-4 space-y-2.5 text-sm">
             <a href="index.html" class="block hover:text-goldBrand py-1">Home</a>
             <a href="about.html" class="block hover:text-goldBrand py-1">About Prospective</a>
             <a href="residential-interior-design.html" class="block hover:text-goldBrand py-1">Residential Interior Design</a>
@@ -96,7 +96,7 @@
             <a href="portfolio.html" class="block hover:text-goldBrand py-1">Our Projects</a>
             <a href="contact.html" class="block hover:text-goldBrand py-1">Contact Us</a>
             <a href="review.html" class="block text-goldBrand font-semibold py-1">Google Review</a>
-        </div>
+        </nav>
     </header>
 
     <!-- Hero Banner -->
