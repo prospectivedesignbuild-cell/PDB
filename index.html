@@ -133,10 +133,15 @@
 </head>
 <body class="bg-offWhite text-gray-900">
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:p-3">Skip to content</a>
-            <img src="/logo.png" alt="Prospective Design And Build logo" class="w-full h-full object-cover" width="48" height="48">
+
+  <header class="fixed top-0 left-0 right-0 z-50 bg-emeraldBrand/95 backdrop-blur-md text-white border-b border-goldBrand/30">
+    <div class="max-w-7xl mx-auto px-5 h-20 flex items-center justify-between gap-4">
+      <a href="/" class="flex items-center gap-3 shrink-0">
+        <div class="w-12 h-12 rounded-full overflow-hidden border border-goldBrand/60 shrink-0 bg-emeraldBrand">
+          <img src="/logo.png" alt="Prospective Design And Build logo" class="w-full h-full object-cover scale-105" width="48" height="48">
         </div>
         <div>
-          <div class="font-serif text-xl font-bold text-goldBrand">PROSPECTIVE</div>
+          <div class="font-serif text-xl font-bold text-goldBrand leading-tight">PROSPECTIVE</div>
           <div class="text-[10px] tracking-[.2em] uppercase">Design And Build</div>
         </div>
       </a>
@@ -170,16 +175,16 @@
     </div>
 
     <nav id="mobileMenu" class="hidden lg:hidden bg-emeraldBrand border-t border-goldBrand/30 px-6 py-5 space-y-3 text-sm" aria-label="Mobile navigation">
-      <a href="/" class="block py-1">Home</a>
-      <a href="/about.html" class="block py-1">About</a>
-      <a href="/residential-interior-design.html" class="block py-1">Residential Interiors</a>
-      <a href="/luxury-villa-interior-design.html" class="block py-1">Luxury Villa Interiors</a>
-      <a href="/commercial-interior-design.html" class="block py-1">Commercial Interiors</a>
-      <a href="/hospitality-interior-design.html" class="block py-1">Hospitality Interiors</a>
-      <a href="/turnkey-interior-solutions.html" class="block py-1">Turnkey Solutions</a>
-      <a href="/portfolio.html" class="block py-1">Our Projects</a>
-      <a href="/review.html" class="block py-1">Reviews</a>
-      <a href="/contact.html" class="block py-1">Contact</a>
+      <a href="/" class="block py-1 text-goldBrand">Home</a>
+      <a href="/about.html" class="block py-1 hover:text-goldBrand">About</a>
+      <a href="/residential-interior-design.html" class="block py-1 hover:text-goldBrand">Residential Interiors</a>
+      <a href="/luxury-villa-interior-design.html" class="block py-1 hover:text-goldBrand">Luxury Villa Interiors</a>
+      <a href="/commercial-interior-design.html" class="block py-1 hover:text-goldBrand">Commercial Interiors</a>
+      <a href="/hospitality-interior-design.html" class="block py-1 hover:text-goldBrand">Hospitality Interiors</a>
+      <a href="/turnkey-interior-solutions.html" class="block py-1 hover:text-goldBrand">Turnkey Solutions</a>
+      <a href="/portfolio.html" class="block py-1 hover:text-goldBrand">Our Projects</a>
+      <a href="/review.html" class="block py-1 hover:text-goldBrand">Reviews</a>
+      <a href="/contact.html" class="block py-1 hover:text-goldBrand">Contact</a>
       <a href="https://wa.me/919235261004" target="_blank" rel="noopener noreferrer" class="block py-2 text-goldBrand font-bold">WhatsApp Enquiry</a>
     </nav>
   </header>
@@ -252,159 +257,183 @@
           <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3">From Concept To Completion</h2>
           <div class="gold-line"></div>
         </div>
-        <ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          <li class="border-t-2 border-goldBrand pt-5"><h3 class="font-serif text-xl font-bold text-emeraldBrand mb-2">1. Consultation</h3><p class="text-sm text-gray-600 leading-relaxed">Understanding your requirements, space, scope and project goals.</p></li>
-          <li class="border-t-2 border-goldBrand pt-5"><h3 class="font-serif text-xl font-bold text-emeraldBrand mb-2">2. Design &amp; Planning</h3><p class="text-sm text-gray-600 leading-relaxed">Layout planning, design concepts, 3D visualisation and specifications.</p></li>
-          <li class="border-t-2 border-goldBrand pt-5"><h3 class="font-serif text-xl font-bold text-emeraldBrand mb-2">3. Execution</h3><p class="text-sm text-gray-600 leading-relaxed">Coordinated materials, civil work, installations and site execution.</p></li>
-          <li class="border-t-2 border-goldBrand pt-5"><h3 class="font-serif text-xl font-bold text-emeraldBrand mb-2">4. Handover</h3><p class="text-sm text-gray-600 leading-relaxed">Final inspection, finishing and project handover as per agreed scope.</p></li>
-        </ol>
-      </div>
-    </section>
-                <select id="projectType" class="w-full border rounded-md px-3 py-3 bg-white">
-              <option value="residential">Residential / Apartment</option>
-              <option value="villa">Luxury Villa / Independent Kothi</option>
-              <option value="commercial">Commercial / Office / Showroom</option>
-              <option value="hospitality">Hospitality / Restaurant / Guest House</option>
-            </select>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="p-6 rounded-xl bg-offWhite border">
+            <div class="text-goldBrand font-serif text-3xl font-bold mb-3">01</div>
+            <h3 class="font-serif text-xl font-bold text-emeraldBrand mb-2">Consultation &amp; Site Visit</h3>
+            <p class="text-sm text-gray-600">Understanding your requirements, space measurements, style preferences and indicative budget.</p>
           </div>
-          <div>
-            <label for="finish" class="block text-sm font-semibold mb-1">Finish Specification</label>
-            <select id="finish" class="w-full border rounded-md px-3 py-3 bg-white">
-              <option value="essential">Essential</option>
-              <option value="premium" selected>Premium</option>
-              <option value="luxury">Luxury</option>
-            </select>
+          <div class="p-6 rounded-xl bg-offWhite border">
+            <div class="text-goldBrand font-serif text-3xl font-bold mb-3">02</div>
+            <h3 class="font-serif text-xl font-bold text-emeraldBrand mb-2">3D Design &amp; BOQ</h3>
+            <p class="text-sm text-gray-600">Space planning, 3D visualisation, material selection and transparent bill of quantities.</p>
           </div>
-          <div>
-            <label for="area" class="block text-sm font-semibold mb-1">Approx. Carpet / Interior Area (sq. ft.)</label>
-            <input id="area" type="number" min="100" max="100000" step="50" value="1200" inputmode="numeric" class="w-full border rounded-md px-3 py-3">
-            <p class="text-xs text-gray-500 mt-1">Enter the approximate area to be considered for interior work.</p>
+          <div class="p-6 rounded-xl bg-offWhite border">
+            <div class="text-goldBrand font-serif text-3xl font-bold mb-3">03</div>
+            <h3 class="font-serif text-xl font-bold text-emeraldBrand mb-2">Turnkey Execution</h3>
+            <p class="text-sm text-gray-600">Coordinated civil, electrical, modular kitchen, wardrobe, ceiling and finishing work.</p>
           </div>
-          <div>
-            <label for="location" class="block text-sm font-semibold mb-1">Project Location</label>
-            <select id="location" class="w-full border rounded-md px-3 py-3 bg-white">
-              <option value="lucknow">Lucknow</option>
-              <option value="up">Other city in Uttar Pradesh</option>
-              <option value="india">Other state in India</option>
-            </select>
-          </div>
-          <fieldset>
-            <legend class="block text-sm font-semibold mb-2">Select Required Work Components</legend>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
-              <label class="flex items-center gap-2"><input type="checkbox" class="comp" value="kitchen" checked> Modular kitchen &amp; storage</label>
-              <label class="flex items-center gap-2"><input type="checkbox" class="comp" value="wardrobe" checked> Wardrobes &amp; furniture</label>
-              <label class="flex items-center gap-2"><input type="checkbox" class="comp" value="ceiling" checked> False ceiling &amp; lighting</label>
-              <label class="flex items-center gap-2"><input type="checkbox" class="comp" value="flooring" checked> Flooring &amp; wall finishes</label>
-              <label class="flex items-center gap-2"><input type="checkbox" class="comp" value="civil" checked> Civil &amp; electrical modifications</label>
-              <label class="flex items-center gap-2"><input type="checkbox" class="comp" value="design" checked> Design &amp; 3D visualisation</label>
-            </div>
-          </fieldset>
-        </div>
-
-        <div class="flex flex-col">
-          <div class="bg-emeraldBrand text-white rounded-xl p-6 text-center">
-            <p class="text-xs uppercase tracking-widest text-goldLight mb-2">Indicative Project Budget</p>
-            <p id="estimateValue" class="font-serif text-3xl sm:text-4xl font-bold text-goldBrand" aria-live="polite">₹—</p>
-            <p id="estimateNote" class="text-sm text-gray-200 mt-3">Select your project details to calculate.</p>
-            <p class="text-sm mt-3">Approx. rate: <strong id="rateValue">—</strong></p>
-            <p class="text-sm">Area: <strong id="areaValue">1,200 sq. ft.</strong></p>
-          </div>
-          <div class="grid sm:grid-cols-2 gap-4 mt-5">
-            <div>
-              <label for="leadName" class="block text-sm font-semibold mb-1">Your Name (optional)</label>
-              <input id="leadName" type="text" autocomplete="name" class="w-full border rounded-md px-3 py-3">
-            </div>
-            <div>
-              <label for="leadPhone" class="block text-sm font-semibold mb-1">Mobile Number (optional)</label>
-              <input id="leadPhone" type="tel" inputmode="tel" autocomplete="tel" class="w-full border rounded-md px-3 py-3">
-            </div>
-          </div>
-          <p class="text-xs text-gray-500 mt-4 leading-relaxed">Planning estimate only, not a quotation or commitment. Final pricing depends on site measurements, drawings, brands, materials, specifications, taxes and confirmed scope.</p>
-          <div class="flex flex-col sm:flex-row gap-3 mt-5">
-            <button id="updateBtn" type="button" class="flex-1 bg-goldBrand text-emeraldBrand px-6 py-3 rounded-md font-bold text-sm hover:bg-goldLight">Update Estimate</button>
-            <a id="waBtn" href="https://wa.me/919235261004" target="_blank" rel="noopener noreferrer" class="flex-1 text-center bg-emeraldBrand text-white px-6 py-3 rounded-md font-bold text-sm hover:bg-emeraldLight"><i class="fab fa-whatsapp mr-2"></i> Send Enquiry on WhatsApp</a>
+          <div class="p-6 rounded-xl bg-offWhite border">
+            <div class="text-goldBrand font-serif text-3xl font-bold mb-3">04</div>
+            <h3 class="font-serif text-xl font-bold text-emeraldBrand mb-2">Quality Check &amp; Handover</h3>
+            <p class="text-sm text-gray-600">Final snag checks, deep cleaning and on-time handover of your completed interior space.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="bg-white py-20 border-y" id="contact">
-      <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12">
-        <div>
-          <span class="text-goldBrand uppercase text-xs tracking-widest font-bold">Where We Work</span>
-          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3 mb-5">Interior Design &amp; Turnkey Projects in Lucknow</h2>
-          <p class="text-gray-600 leading-relaxed mb-4">Prospective Design And Build is an interior design and execution business based in Lucknow, Uttar Pradesh. The company works on residential homes, luxury villas, independent kothis, apartments, offices, retail showrooms and hospitality environments.</p>
-          <p class="text-gray-600 leading-relaxed mb-4">Project services may include space planning, design concepts, 3D visualisation, material and finish selection, modular work, site coordination, interior execution and handover, according to the agreed project scope.</p>
-          <p class="text-gray-600 leading-relaxed">For projects outside Lucknow, execution feasibility, travel, logistics and site coordination are assessed individually before a proposal is prepared.</p>
-        </div>
-        <div class="bg-offWhite border rounded-xl p-8">
-          <h3 class="font-serif text-2xl font-bold text-emeraldBrand mb-3">Discuss Your Interior Project</h3>
-          <p class="text-gray-600 text-sm mb-6">Share your location, property type, approximate area and requirements to begin a project discussion.</p>
-          <ul class="space-y-3 text-sm">
-            <li><i class="fas fa-phone text-goldBrand w-6"></i><a href="tel:+919235261004" class="hover:text-goldBrand">+91 92352 61004</a></li>
-            <li><i class="fas fa-envelope text-goldBrand w-6"></i><a href="mailto:prospectivedesignbuild@gmail.com" class="hover:text-goldBrand">prospectivedesignbuild@gmail.com</a></li>
-            <li><i class="fas fa-location-dot text-goldBrand w-6"></i>P Block, Alaknanda Apartment, Opposite DPS, Sector 4, Gomti Nagar Extension, Lucknow, Uttar Pradesh 226010, India</li>
-          </ul>
-          <a href="https://wa.me/919235261004" target="_blank" rel="noopener noreferrer" class="inline-flex mt-6 bg-emeraldBrand text-white px-6 py-3 rounded-md font-bold text-sm hover:bg-emeraldLight"><i class="fab fa-whatsapp mr-2"></i> WhatsApp Us</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="py-20 max-w-4xl mx-auto px-5" id="faq">
+    <section class="py-20 max-w-4xl mx-auto px-5" id="calculator">
       <div class="text-center mb-10">
-        <span class="text-goldBrand uppercase text-xs tracking-widest font-bold">Common Questions</span>
-        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3">Frequently Asked Questions</h2>
+        <span class="text-goldBrand uppercase text-xs tracking-widest font-bold">Quick Planner</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3">Project Cost Estimator</h2>
         <div class="gold-line"></div>
+        <p class="text-gray-600 text-sm">Get an indicative planning figure before we prepare your site-specific BOQ.</p>
       </div>
-      <div class="space-y-3">
-        <details class="faq-item bg-white border rounded-lg p-5">
-          <summary class="flex justify-between items-center font-semibold text-emeraldBrand">Which interior design services do you offer? <i class="fas fa-chevron-down text-xs text-goldBrand transition-transform"></i></summary>
-          <p class="text-gray-600 text-sm leading-relaxed mt-3">We offer residential interiors, luxury villa interiors, commercial interiors, hospitality interiors and complete turnkey interior design and execution, based on the agreed project scope.</p>
-        </details>
-        <details class="faq-item bg-white border rounded-lg p-5">
-          <summary class="flex justify-between items-center font-semibold text-emeraldBrand">Do you provide turnkey interior services in Lucknow? <i class="fas fa-chevron-down text-xs text-goldBrand transition-transform"></i></summary>
-          <p class="text-gray-600 text-sm leading-relaxed mt-3">Yes. We provide coordinated interior design and execution services in Lucknow and consider projects in other locations across India, subject to project scope and feasibility.</p>
-        </details>
-        <details class="faq-item bg-white border rounded-lg p-5">
-          <summary class="flex justify-between items-center font-semibold text-emeraldBrand">Do you undertake luxury villa and independent home projects? <i class="fas fa-chevron-down text-xs text-goldBrand transition-transform"></i></summary>
-          <p class="text-gray-600 text-sm leading-relaxed mt-3">Yes. Services can include space planning, design concepts, 3D visualisation, material selection, execution coordination and handover, according to the agreed scope.</p>
-        </details>
-        <details class="faq-item bg-white border rounded-lg p-5">
-          <summary class="flex justify-between items-center font-semibold text-emeraldBrand">Is the online cost estimate a final quotation? <i class="fas fa-chevron-down text-xs text-goldBrand transition-transform"></i></summary>
-          <p class="text-gray-600 text-sm leading-relaxed mt-3">No. The online estimator provides an indicative planning figure only. A detailed estimate requires site measurements, drawings, material specifications and a confirmed scope of work.</p>
-        </details>
+      <div class="bg-white rounded-2xl shadow-sm border p-6 sm:p-10">
+        <div class="grid sm:grid-cols-2 gap-6 mb-6">
+          <div>
+            <label for="spaceType" class="block text-sm font-semibold text-emeraldBrand mb-2">Property / Space Type</label>
+            <select id="spaceType" class="w-full border rounded-lg px-4 py-3 text-sm focus-ring">
+              <option value="1200">2 BHK / 3 BHK Apartment</option>
+              <option value="1600">Luxury Villa / Independent Home</option>
+              <option value="1400">Commercial Office / Showroom</option>
+              <option value="1800">Hospitality / Hotel / Restaurant</option>
+            </select>
+          </div>
+          <div>
+            <label for="finishLevel" class="block text-sm font-semibold text-emeraldBrand mb-2">Finish Preference</label>
+            <select id="finishLevel" class="w-full border rounded-lg px-4 py-3 text-sm focus-ring">
+              <option value="1">Essential (Standard Laminate &amp; Finishes)</option>
+              <option value="1.35" selected>Premium (Acrylic / Veneer &amp; Designer Lighting)</option>
+              <option value="1.75">Luxury (Bespoke Materials &amp; Custom Millwork)</option>
+            </select>
+          </div>
+        </div>
+        <div class="mb-6">
+          <label for="carpetArea" class="block text-sm font-semibold text-emeraldBrand mb-2">Approximate Area (sq. ft.): <span id="areaValue" class="text-goldBrand font-bold">1500 sq. ft.</span></label>
+          <input id="carpetArea" type="range" min="500" max="10000" step="100" value="1500" class="w-full accent-[#043927]">
+        </div>
+        <div class="bg-emeraldBrand text-white rounded-xl p-6 text-center">
+          <div class="text-xs uppercase tracking-widest text-goldLight mb-1">Indicative Estimate</div>
+          <div id="estimateOutput" class="font-serif text-3xl sm:text-4xl font-bold text-goldBrand">₹24,30,000</div>
+          <p class="text-xs text-gray-300 mt-2">Indicative only. Final quote depends on site measurements, drawings and confirmed material scope.</p>
+          <a href="https://wa.me/919235261004?text=Hello%20Prospective%20Design%20And%20Build%2C%20I%20checked%20the%20online%20estimator%20and%20want%20a%20detailed%20quote." target="_blank" rel="noopener noreferrer" class="inline-flex items-center mt-5 bg-goldBrand text-emeraldBrand px-6 py-3 rounded-md text-sm font-bold hover:bg-goldLight">
+            <i class="fab fa-whatsapp mr-2"></i> Get Detailed Quote
+          </a>
+        </div>
       </div>
     </section>
 
-    <footer class="bg-emeraldBrand text-white border-t border-goldBrand/30">
-      <div class="max-w-7xl mx-auto px-5 py-12 grid md:grid-cols-3 gap-10">
-        <div>
-          <div class="font-serif text-2xl font-bold text-goldBrand">PROSPECTIVE</div>
-          <div class="text-xs tracking-[.2em] uppercase mb-4">Design And Build</div>
-          <p class="text-sm text-gray-300 leading-relaxed">Structured Interiors. Reliable Execution. Luxury interior design and complete turnkey interior solutions in Lucknow and across India.</p>
+    <section class="bg-white py-20 border-t" id="faq">
+      <div class="max-w-4xl mx-auto px-5">
+        <div class="text-center mb-12">
+          <span class="text-goldBrand uppercase text-xs tracking-widest font-bold">FAQs</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3">Frequently Asked Questions</h2>
+          <div class="gold-line"></div>
         </div>
-        <div>
-          <h2 class="font-semibold text-goldBrand mb-4">Quick Links</h2>
-          <ul class="space-y-2 text-sm text-gray-300">
-            <li><a href="/about.html" class="hover:text-goldBrand">About Us</a></li>
-            <li><a href="/residential-interior-design.html" class="hover:text-goldBrand">Residential Interiors</a></li>
-            <li><a href="/luxury-villa-interior-design.html" class="hover:text-goldBrand">Luxury Villa Interiors</a></li>
-            <li><a href="/commercial-interior-design.html" class="hover:text-goldBrand">Commercial Interiors</a></li>
-            <li><a href="/portfolio.html" class="hover:text-goldBrand">Our Projects</a></li>
-            <li><a href="/contact.html" class="hover:text-goldBrand">Contact</a></li>
-          </ul>
+        <div class="space-y-4">
+          <details class="faq-item bg-offWhite border rounded-xl p-5">
+            <summary class="flex items-center justify-between font-semibold text-emeraldBrand">
+              Which interior design services do you offer?
+              <i class="fas fa-chevron-down text-goldBrand transition-transform"></i>
+            </summary>
+            <p class="text-sm text-gray-600 mt-3 leading-relaxed">Prospective Design And Build offers residential interiors, luxury villa interiors, commercial interiors, hospitality interiors and complete turnkey interior design and execution.</p>
+          </details>
+          <details class="faq-item bg-offWhite border rounded-xl p-5">
+            <summary class="flex items-center justify-between font-semibold text-emeraldBrand">
+              Do you provide turnkey interior services in Lucknow?
+              <i class="fas fa-chevron-down text-goldBrand transition-transform"></i>
+            </summary>
+            <p class="text-sm text-gray-600 mt-3 leading-relaxed">Yes. We provide coordinated interior design and execution services in Lucknow and undertake projects in other locations across India, subject to project scope and feasibility.</p>
+          </details>
+          <details class="faq-item bg-offWhite border rounded-xl p-5">
+            <summary class="flex items-center justify-between font-semibold text-emeraldBrand">
+              Do you undertake luxury villa and independent home projects?
+              <i class="fas fa-chevron-down text-goldBrand transition-transform"></i>
+            </summary>
+            <p class="text-sm text-gray-600 mt-3 leading-relaxed">Yes. Services can include space planning, design concepts, 3D visualisation, material selection, execution coordination and handover, according to the agreed scope.</p>
+          </details>
+          <details class="faq-item bg-offWhite border rounded-xl p-5">
+            <summary class="flex items-center justify-between font-semibold text-emeraldBrand">
+              Is the online cost estimate a final quotation?
+              <i class="fas fa-chevron-down text-goldBrand transition-transform"></i>
+            </summary>
+            <p class="text-sm text-gray-600 mt-3 leading-relaxed">No. The online estimator provides an indicative planning figure only. A detailed estimate requires site measurements, drawings, material specifications and a confirmed scope of work.</p>
+          </details>
         </div>
-        <div>
-          <h2 class="font-semibold text-goldBrand mb-4">Contact</h2>
-          <ul class="space-y-3 text-sm text-gray-300">
-            <li><i class="fas fa-phone text-goldBrand w-6"></i><a href="tel:+919235261004" class="hover:text-goldBrand">+91 92352 61004</a></li>
-            <li><i class="fas fa-envelope text-goldBrand w-6"></i><a href="mailto:prospectivedesignbuild@gmail.com" class="hover:text-goldBrand">prospectivedesignbuild@gmail.com</a></li>
-                <section class="py-20 max-w-5xl mx-auto px-5" id="calculator">
-      <div class="text-center mb-10">
-        <span class="text-goldBrand uppercase text-xs tracking-widest font-bold">Plan Your Project</span>
-        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldBrand mt-3">Turnkey Interior Cost Estimator</h2>
-        <div class="gold-line"></div>
-        <p class="max-w-2xl mx-auto text-gray-600">Create an indicative planning estimate based on your project type, area and selected scope.</p>
       </div>
-      <div class="bg-white rounded-xl border shadow-sm p-6 sm:p-8 grid md:grid-cols-2 gap-8">
-        <div class="space-y-5">
+    </section>
+  </main>
+
+  <footer class="bg-emeraldBrand text-white pt-16 pb-8 border-t border-goldBrand/30">
+    <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-3 gap-10 pb-12 border-b border-white/10">
+      <div>
+        <div class="font-serif text-2xl font-bold text-goldBrand mb-2">PROSPECTIVE</div>
+        <div class="text-xs tracking-[.2em] uppercase text-gray-300 mb-4">Design And Build</div>
+        <p class="text-sm text-gray-300 leading-relaxed">Turnkey interior design and execution for luxury homes, villas, commercial spaces and hospitality projects in Lucknow and across India.</p>
+      </div>
+      <div>
+        <h3 class="font-serif text-lg font-bold text-goldBrand mb-4">Quick Links</h3>
+        <ul class="space-y-2 text-sm text-gray-300">
+          <li><a href="/" class="hover:text-goldBrand">Home</a></li>
+          <li><a href="/about.html" class="hover:text-goldBrand">About</a></li>
+          <li><a href="/services.html" class="hover:text-goldBrand">Services</a></li>
+          <li><a href="/portfolio.html" class="hover:text-goldBrand">Our Projects</a></li>
+          <li><a href="/review.html" class="hover:text-goldBrand">Reviews</a></li>
+          <li><a href="/contact.html" class="hover:text-goldBrand">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-serif text-lg font-bold text-goldBrand mb-4">Contact</h3>
+        <p class="text-sm text-gray-300 mb-2"><i class="fas fa-location-dot text-goldBrand mr-2"></i>P Block, Alaknanda Apartment, Opposite DPS, Sector 4, Gomti Nagar Extension, Lucknow, UP 226010</p>
+        <p class="text-sm text-gray-300 mb-2"><i class="fas fa-phone text-goldBrand mr-2"></i><a href="tel:+919235261004" class="hover:text-goldBrand">+91 92352 61004</a></p>
+        <p class="text-sm text-gray-300 mb-4"><i class="fas fa-envelope text-goldBrand mr-2"></i><a href="mailto:prospectivedesignbuild@gmail.com" class="hover:text-goldBrand">prospectivedesignbuild@gmail.com</a></p>
+        <div class="flex gap-4 text-lg">
+          <a href="https://www.instagram.com/prospectivedesignbui" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-goldBrand hover:text-goldLight"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/prospectivedesignbui" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="text-goldBrand hover:text-goldLight"><i class="fab fa-facebook"></i></a>
+          <a href="https://wa.me/919235261004" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="text-goldBrand hover:text-goldLight"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-5 pt-6 text-center text-xs text-gray-400">
+      &copy; <span id="year">2026</span> Prospective Design And Build. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.getElementById('menuButton');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuButton && mobileMenu) {
+      menuButton.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        menuButton.setAttribute('aria-expanded', String(!isHidden));
+      });
+    }
+
+    const spaceType = document.getElementById('spaceType');
+    const finishLevel = document.getElementById('finishLevel');
+    const carpetArea = document.getElementById('carpetArea');
+    const areaValue = document.getElementById('areaValue');
+    const estimateOutput = document.getElementById('estimateOutput');
+
+    function updateEstimate() {
+      const area = Number(carpetArea.value);
+      const baseRate = Number(spaceType.value);
+      const multiplier = Number(finishLevel.value);
+      const total = Math.round(area * baseRate * multiplier);
+      areaValue.textContent = area.toLocaleString('en-IN') + ' sq. ft.';
+      estimateOutput.textContent = '₹' + total.toLocaleString('en-IN');
+    }
+
+    if (spaceType && finishLevel && carpetArea) {
+      spaceType.addEventListener('change', updateEstimate);
+      finishLevel.addEventListener('change', updateEstimate);
+      carpetArea.addEventListener('input', updateEstimate);
+      updateEstimate();
+    }
+
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
